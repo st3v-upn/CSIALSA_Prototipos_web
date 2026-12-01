@@ -1704,5 +1704,1523 @@
                 </div>
               </article>
             </section>
-
-
+            <section id="d00" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
+              <h1 tabindex="-1">SOL-0248 · Cemento Portland tipo I</h1>
+              <p>Edificio Los Olivos   /   Losa de concreto · Nivel 02</p>
+              <span>Pendiente</span>
+              <div>
+                <article>
+                  <span>Cantidad vigente</span>
+                  <strong>70 bolsas</strong>
+                  <small>Pedido corregido · antes 80 bolsas</small>
+                </article>
+                <article>
+                  <span>Prioridad</span>
+                  <strong>Crítica</strong>
+                  <small>Fecha requerida · 22 oct 2026</small>
+                </article>
+                <article>
+                  <span>Estado del pedido</span>
+                  <strong>Pendiente</strong>
+                  <small>Seguimiento logístico</small>
+                </article>
+              </div>
+              <div>
+                <article>
+                  <h2>Historial del pedido</h2>
+                  <div>
+                    <div>
+                      <p>Corrección · 20 oct</p>
+                      <p>Cantidad: 80 → 70 bolsas.</p>
+                    </div>
+                    <div>
+                      <p>Registro · 19 oct</p>
+                      <p>80 bolsas solicitadas.</p>
+                    </div>
+                  </div>
+                </article>
+                <article>
+                  <h2>Atención logística</h2>
+                  <div>
+                    <dl>
+                      <div>
+                        <dt>Solicitante</dt>
+                        <dd>Enrique Saucedo Ruiz</dd>
+                      </div>
+                      <div>
+                        <dt>Material</dt>
+                        <dd>Cemento Portland tipo I</dd>
+                      </div>
+                      <div>
+                        <dt>Fecha requerida</dt>
+                        <dd>22 oct 2026</dd>
+                      </div>
+                    </dl>
+                    <button type="button" data-to="c00">Iniciar atención</button>
+                  </div>
+                </article>
+              </div>
+              <button type="button" data-to="@orderBack" data-value="backLabel">Volver a la bandeja</button>
+            </section>
+            <section id="c00" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
+              <h1 tabindex="-1">Iniciar atención</h1>
+              <p>Revisa el pedido y la observación antes de confirmar el cambio.</p>
+              <article>
+                <h2>Resumen de la actualización</h2>
+                <div>
+                  <dl>
+                    <div>
+                      <dt>Pedido y obra</dt>
+                      <dd>SOL-0248 · Edificio Los Olivos</dd>
+                    </div>
+                    <div>
+                      <dt>Material y cantidad</dt>
+                      <dd>Cemento Portland tipo I · 70 bolsas</dd>
+                    </div>
+                    <div>
+                      <dt>Estado actual</dt>
+                      <dd>Pendiente</dd>
+                    </div>
+                    <div>
+                      <dt>Nuevo estado</dt>
+                      <dd>En proceso</dd>
+                    </div>
+                    <div>
+                      <dt>Observación seleccionada</dt>
+                      <dd>
+                        <span data-value="draft">
+                        </span>
+                      </dd>
+                    </div>
+                  </dl>
+                  <button type="button" data-to="pick00">Cambiar observación</button>
+                  <div>
+                    <button type="button" data-to="d00">Cancelar</button>
+                    <button type="button" data-to="!o0:1">Confirmar cambio</button>
+                  </div>
+                </div>
+              </article>
+            </section>
+            <section id="pick00" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
+              <h1 tabindex="-1">Seleccionar observación</h1>
+              <p>SOL-0248 · Edificio Los Olivos</p>
+              <article>
+                <h2>Observación para en proceso</h2>
+                <div>
+                  <p>Seleccionada · <strong data-value="draft"></strong></p>
+                  <button type="button" data-to="note:00:0">Pedido en preparación en almacén.</button>
+                  <button type="button" data-to="note:00:1">Disponibilidad del material en verificación.</button>
+                  <button type="button" data-to="note:00:2">Cantidad corregida verificada: 70 bolsas.</button>
+                  <button type="button" data-to="other00">Otra observación</button>
+                  <button type="button" data-to="c00">Volver al resumen</button>
+                </div>
+              </article>
+            </section>
+            <section id="other00" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
+              <h1 tabindex="-1">Otra observación</h1>
+              <p>SOL-0248 · En proceso</p>
+              <article>
+                <h2>Observación personalizada</h2>
+                <div>
+                  <p>Nota adicional para este pedido.</p>
+                  <label>Observación<textarea maxlength="300" rows="3" required>
+                    </textarea>
+                  </label>
+                  <div>
+                    <button type="button" data-to="note:00:custom">Usar observación</button>
+                    <button type="button" data-to="pick00">Cancelar</button>
+                  </div>
+                </div>
+              </article>
+            </section>
+            <section id="d01" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
+              <h1 tabindex="-1">SOL-0248 · Cemento Portland tipo I</h1>
+              <p>Edificio Los Olivos   /   Losa de concreto · Nivel 02</p>
+              <span>En proceso</span>
+              <div>
+                <article>
+                  <span>Cantidad vigente</span>
+                  <strong>70 bolsas</strong>
+                  <small>Pedido corregido · antes 80 bolsas</small>
+                </article>
+                <article>
+                  <span>Prioridad</span>
+                  <strong>Crítica</strong>
+                  <small>Fecha requerida · 22 oct 2026</small>
+                </article>
+                <article>
+                  <span>Estado del pedido</span>
+                  <strong>En proceso</strong>
+                  <small>Seguimiento logístico</small>
+                </article>
+              </div>
+              <div>
+                <article>
+                  <h2>Historial del pedido</h2>
+                  <div>
+                    <div>
+                      <p>Atención</p>
+                      <p>
+                        <span data-value="n00">Pedido en preparación.</span>
+                      </p>
+                    </div>
+                    <div>
+                      <p>Corrección · 20 oct</p>
+                      <p>Cantidad: 80 → 70 bolsas.</p>
+                    </div>
+                    <div>
+                      <p>Registro · 19 oct</p>
+                      <p>80 bolsas solicitadas.</p>
+                    </div>
+                  </div>
+                </article>
+                <article>
+                  <h2>Atención logística</h2>
+                  <div>
+                    <dl>
+                      <div>
+                        <dt>Solicitante</dt>
+                        <dd>Enrique Saucedo Ruiz</dd>
+                      </div>
+                      <div>
+                        <dt>Material</dt>
+                        <dd>Cemento Portland tipo I</dd>
+                      </div>
+                      <div>
+                        <dt>Fecha requerida</dt>
+                        <dd>22 oct 2026</dd>
+                      </div>
+                    </dl>
+                    <button type="button" data-to="c01">Registrar despacho</button>
+                  </div>
+                </article>
+              </div>
+              <button type="button" data-to="@orderBack" data-value="backLabel">Volver a la bandeja</button>
+            </section>
+            <section id="c01" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
+              <h1 tabindex="-1">Registrar despacho</h1>
+              <p>Revisa el pedido y la observación antes de confirmar el cambio.</p>
+              <article>
+                <h2>Resumen de la actualización</h2>
+                <div>
+                  <dl>
+                    <div>
+                      <dt>Pedido y obra</dt>
+                      <dd>SOL-0248 · Edificio Los Olivos</dd>
+                    </div>
+                    <div>
+                      <dt>Material y cantidad</dt>
+                      <dd>Cemento Portland tipo I · 70 bolsas</dd>
+                    </div>
+                    <div>
+                      <dt>Estado actual</dt>
+                      <dd>En proceso</dd>
+                    </div>
+                    <div>
+                      <dt>Nuevo estado</dt>
+                      <dd>En tránsito</dd>
+                    </div>
+                    <div>
+                      <dt>Observación seleccionada</dt>
+                      <dd>
+                        <span data-value="draft">
+                        </span>
+                      </dd>
+                    </div>
+                  </dl>
+                  <button type="button" data-to="pick01">Cambiar observación</button>
+                  <div>
+                    <button type="button" data-to="d01">Cancelar</button>
+                    <button type="button" data-to="!o0:2">Confirmar cambio</button>
+                  </div>
+                </div>
+              </article>
+            </section>
+            <section id="pick01" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
+              <h1 tabindex="-1">Seleccionar observación</h1>
+              <p>SOL-0248 · Edificio Los Olivos</p>
+              <article>
+                <h2>Observación para en tránsito</h2>
+                <div>
+                  <p>Seleccionada · <strong data-value="draft"></strong></p>
+                  <button type="button" data-to="note:01:0">Vehículo en ruta hacia el acceso principal.</button>
+                  <button type="button" data-to="note:01:1">Despacho coordinado con el residente.</button>
+                  <button type="button" data-to="note:01:2">Material cargado para su traslado.</button>
+                  <button type="button" data-to="other01">Otra observación</button>
+                  <button type="button" data-to="c01">Volver al resumen</button>
+                </div>
+              </article>
+            </section>
+            <section id="other01" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
+              <h1 tabindex="-1">Otra observación</h1>
+              <p>SOL-0248 · En tránsito</p>
+              <article>
+                <h2>Observación personalizada</h2>
+                <div>
+                  <p>Nota adicional para este pedido.</p>
+                  <label>Observación<textarea maxlength="300" rows="3" required>
+                    </textarea>
+                  </label>
+                  <div>
+                    <button type="button" data-to="note:01:custom">Usar observación</button>
+                    <button type="button" data-to="pick01">Cancelar</button>
+                  </div>
+                </div>
+              </article>
+            </section>
+            <section id="d02" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
+              <h1 tabindex="-1">SOL-0248 · Cemento Portland tipo I</h1>
+              <p>Edificio Los Olivos   /   Losa de concreto · Nivel 02</p>
+              <span>En tránsito</span>
+              <div>
+                <article>
+                  <span>Cantidad vigente</span>
+                  <strong>70 bolsas</strong>
+                  <small>Pedido corregido · antes 80 bolsas</small>
+                </article>
+                <article>
+                  <span>Prioridad</span>
+                  <strong>Crítica</strong>
+                  <small>Fecha requerida · 22 oct 2026</small>
+                </article>
+                <article>
+                  <span>Estado del pedido</span>
+                  <strong>En tránsito</strong>
+                  <small>Seguimiento logístico</small>
+                </article>
+              </div>
+              <div>
+                <article>
+                  <h2>Historial del pedido</h2>
+                  <div>
+                    <div>
+                      <p>Despacho</p>
+                      <p>
+                        <span data-value="n01">Vehículo en ruta hacia el acceso principal.</span>
+                      </p>
+                    </div>
+                    <div>
+                      <p>Atención</p>
+                      <p>
+                        <span data-value="n00">Pedido en preparación.</span>
+                      </p>
+                    </div>
+                    <div>
+                      <p>Corrección · 20 oct</p>
+                      <p>Cantidad: 80 → 70 bolsas.</p>
+                    </div>
+                    <div>
+                      <p>Registro · 19 oct</p>
+                      <p>80 bolsas solicitadas.</p>
+                    </div>
+                  </div>
+                </article>
+                <article>
+                  <h2>Atención logística</h2>
+                  <div>
+                    <dl>
+                      <div>
+                        <dt>Solicitante</dt>
+                        <dd>Enrique Saucedo Ruiz</dd>
+                      </div>
+                      <div>
+                        <dt>Material</dt>
+                        <dd>Cemento Portland tipo I</dd>
+                      </div>
+                      <div>
+                        <dt>Fecha requerida</dt>
+                        <dd>22 oct 2026</dd>
+                      </div>
+                    </dl>
+                    <button type="button" data-to="c02">Confirmar entrega</button>
+                  </div>
+                </article>
+              </div>
+              <button type="button" data-to="@orderBack" data-value="backLabel">Volver a la bandeja</button>
+            </section>
+            <section id="c02" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
+              <h1 tabindex="-1">Confirmar entrega</h1>
+              <p>Revisa el pedido y la observación antes de confirmar el cambio.</p>
+              <article>
+                <h2>Resumen de la actualización</h2>
+                <div>
+                  <dl>
+                    <div>
+                      <dt>Pedido y obra</dt>
+                      <dd>SOL-0248 · Edificio Los Olivos</dd>
+                    </div>
+                    <div>
+                      <dt>Material y cantidad</dt>
+                      <dd>Cemento Portland tipo I · 70 bolsas</dd>
+                    </div>
+                    <div>
+                      <dt>Estado actual</dt>
+                      <dd>En tránsito</dd>
+                    </div>
+                    <div>
+                      <dt>Nuevo estado</dt>
+                      <dd>Entregado</dd>
+                    </div>
+                    <div>
+                      <dt>Observación seleccionada</dt>
+                      <dd>
+                        <span data-value="draft">
+                        </span>
+                      </dd>
+                    </div>
+                  </dl>
+                  <button type="button" data-to="pick02">Cambiar observación</button>
+                  <div>
+                    <button type="button" data-to="d02">Cancelar</button>
+                    <button type="button" data-to="!o0:3">Confirmar cambio</button>
+                  </div>
+                </div>
+              </article>
+            </section>
+            <section id="pick02" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
+              <h1 tabindex="-1">Seleccionar observación</h1>
+              <p>SOL-0248 · Edificio Los Olivos</p>
+              <article>
+                <h2>Observación para entregado</h2>
+                <div>
+                  <p>Seleccionada · <strong data-value="draft"></strong></p>
+                  <button type="button" data-to="note:02:0">Entrega confirmada en obra.</button>
+                  <button type="button" data-to="note:02:1">Recepción verificada con el residente.</button>
+                  <button type="button" data-to="note:02:2">Cantidad recibida verificada en obra.</button>
+                  <button type="button" data-to="other02">Otra observación</button>
+                  <button type="button" data-to="c02">Volver al resumen</button>
+                </div>
+              </article>
+            </section>
+            <section id="other02" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
+              <h1 tabindex="-1">Otra observación</h1>
+              <p>SOL-0248 · Entregado</p>
+              <article>
+                <h2>Observación personalizada</h2>
+                <div>
+                  <p>Nota adicional para este pedido.</p>
+                  <label>Observación<textarea maxlength="300" rows="3" required>
+                    </textarea>
+                  </label>
+                  <div>
+                    <button type="button" data-to="note:02:custom">Usar observación</button>
+                    <button type="button" data-to="pick02">Cancelar</button>
+                  </div>
+                </div>
+              </article>
+            </section>
+            <section id="d03" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
+              <h1 tabindex="-1">SOL-0248 · Cemento Portland tipo I</h1>
+              <p>Edificio Los Olivos   /   Losa de concreto · Nivel 02</p>
+              <span>Entregado</span>
+              <div>
+                <article>
+                  <span>Cantidad vigente</span>
+                  <strong>70 bolsas</strong>
+                  <small>Pedido corregido · antes 80 bolsas</small>
+                </article>
+                <article>
+                  <span>Prioridad</span>
+                  <strong>Crítica</strong>
+                  <small>Fecha requerida · 22 oct 2026</small>
+                </article>
+                <article>
+                  <span>Estado del pedido</span>
+                  <strong>Entregado</strong>
+                  <small>Seguimiento logístico</small>
+                </article>
+              </div>
+              <div>
+                <article>
+                  <h2>Historial del pedido</h2>
+                  <div>
+                    <div>
+                      <p>Entrega</p>
+                      <p>
+                        <span data-value="n02">Entrega confirmada en obra.</span>
+                      </p>
+                    </div>
+                    <div>
+                      <p>Despacho</p>
+                      <p>
+                        <span data-value="n01">Vehículo en ruta hacia el acceso principal.</span>
+                      </p>
+                    </div>
+                    <div>
+                      <p>Atención</p>
+                      <p>
+                        <span data-value="n00">Pedido en preparación.</span>
+                      </p>
+                    </div>
+                    <div>
+                      <p>Corrección · 20 oct</p>
+                      <p>Cantidad: 80 → 70 bolsas.</p>
+                    </div>
+                    <div>
+                      <p>Registro · 19 oct</p>
+                      <p>80 bolsas solicitadas.</p>
+                    </div>
+                  </div>
+                </article>
+                <article>
+                  <h2>Atención logística</h2>
+                  <div>
+                    <dl>
+                      <div>
+                        <dt>Solicitante</dt>
+                        <dd>Enrique Saucedo Ruiz</dd>
+                      </div>
+                      <div>
+                        <dt>Material</dt>
+                        <dd>Cemento Portland tipo I</dd>
+                      </div>
+                      <div>
+                        <dt>Fecha requerida</dt>
+                        <dd>22 oct 2026</dd>
+                      </div>
+                    </dl>
+                    <span>Entrega confirmada</span>
+                  </div>
+                </article>
+              </div>
+              <button type="button" data-to="@orderBack" data-value="backLabel">Volver a la bandeja</button>
+            </section>
+            <section id="d10" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
+              <h1 tabindex="-1">SOL-0247 · Pintura látex blanca</h1>
+              <p>Oficinas San Isidro   /   Acabados · Nivel 01</p>
+              <span>Pendiente</span>
+              <div>
+                <article>
+                  <span>Cantidad vigente</span>
+                  <strong>12 galones</strong>
+                  <small>Pedido original</small>
+                </article>
+                <article>
+                  <span>Prioridad</span>
+                  <strong>Media</strong>
+                  <small>Fecha requerida · 26 oct 2026</small>
+                </article>
+                <article>
+                  <span>Estado del pedido</span>
+                  <strong>Pendiente</strong>
+                  <small>Seguimiento logístico</small>
+                </article>
+              </div>
+              <div>
+                <article>
+                  <h2>Historial del pedido</h2>
+                  <div>
+                    <div>
+                      <p>Registro · 19 oct</p>
+                      <p>12 galones solicitados.</p>
+                    </div>
+                  </div>
+                </article>
+                <article>
+                  <h2>Atención logística</h2>
+                  <div>
+                    <dl>
+                      <div>
+                        <dt>Solicitante</dt>
+                        <dd>Equipo de campo · San Isidro</dd>
+                      </div>
+                      <div>
+                        <dt>Material</dt>
+                        <dd>Pintura látex blanca</dd>
+                      </div>
+                      <div>
+                        <dt>Fecha requerida</dt>
+                        <dd>26 oct 2026</dd>
+                      </div>
+                    </dl>
+                    <button type="button" data-to="c10">Iniciar atención</button>
+                  </div>
+                </article>
+              </div>
+              <button type="button" data-to="@orderBack" data-value="backLabel">Volver a la bandeja</button>
+            </section>
+            <section id="c10" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
+              <h1 tabindex="-1">Iniciar atención</h1>
+              <p>Revisa el pedido y la observación antes de confirmar el cambio.</p>
+              <article>
+                <h2>Resumen de la actualización</h2>
+                <div>
+                  <dl>
+                    <div>
+                      <dt>Pedido y obra</dt>
+                      <dd>SOL-0247 · Oficinas San Isidro</dd>
+                    </div>
+                    <div>
+                      <dt>Material y cantidad</dt>
+                      <dd>Pintura látex blanca · 12 galones</dd>
+                    </div>
+                    <div>
+                      <dt>Estado actual</dt>
+                      <dd>Pendiente</dd>
+                    </div>
+                    <div>
+                      <dt>Nuevo estado</dt>
+                      <dd>En proceso</dd>
+                    </div>
+                    <div>
+                      <dt>Observación seleccionada</dt>
+                      <dd>
+                        <span data-value="draft">
+                        </span>
+                      </dd>
+                    </div>
+                  </dl>
+                  <button type="button" data-to="pick10">Cambiar observación</button>
+                  <div>
+                    <button type="button" data-to="d10">Cancelar</button>
+                    <button type="button" data-to="!o1:1">Confirmar cambio</button>
+                  </div>
+                </div>
+              </article>
+            </section>
+            <section id="pick10" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
+              <h1 tabindex="-1">Seleccionar observación</h1>
+              <p>SOL-0247 · Oficinas San Isidro</p>
+              <article>
+                <h2>Observación para en proceso</h2>
+                <div>
+                  <p>Seleccionada · <strong data-value="draft"></strong></p>
+                  <button type="button" data-to="note:10:0">Pedido en preparación en almacén.</button>
+                  <button type="button" data-to="note:10:1">Disponibilidad del material en verificación.</button>
+                  <button type="button" data-to="note:10:2">Cantidad verificada: 12 galones.</button>
+                  <button type="button" data-to="other10">Otra observación</button>
+                  <button type="button" data-to="c10">Volver al resumen</button>
+                </div>
+              </article>
+            </section>
+            <section id="other10" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
+              <h1 tabindex="-1">Otra observación</h1>
+              <p>SOL-0247 · En proceso</p>
+              <article>
+                <h2>Observación personalizada</h2>
+                <div>
+                  <p>Nota adicional para este pedido.</p>
+                  <label>Observación<textarea maxlength="300" rows="3" required>
+                    </textarea>
+                  </label>
+                  <div>
+                    <button type="button" data-to="note:10:custom">Usar observación</button>
+                    <button type="button" data-to="pick10">Cancelar</button>
+                  </div>
+                </div>
+              </article>
+            </section>
+            <section id="d11" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
+              <h1 tabindex="-1">SOL-0247 · Pintura látex blanca</h1>
+              <p>Oficinas San Isidro   /   Acabados · Nivel 01</p>
+              <span>En proceso</span>
+              <div>
+                <article>
+                  <span>Cantidad vigente</span>
+                  <strong>12 galones</strong>
+                  <small>Pedido original</small>
+                </article>
+                <article>
+                  <span>Prioridad</span>
+                  <strong>Media</strong>
+                  <small>Fecha requerida · 26 oct 2026</small>
+                </article>
+                <article>
+                  <span>Estado del pedido</span>
+                  <strong>En proceso</strong>
+                  <small>Seguimiento logístico</small>
+                </article>
+              </div>
+              <div>
+                <article>
+                  <h2>Historial del pedido</h2>
+                  <div>
+                    <div>
+                      <p>Atención</p>
+                      <p>
+                        <span data-value="n10">Pedido en preparación.</span>
+                      </p>
+                    </div>
+                    <div>
+                      <p>Registro · 19 oct</p>
+                      <p>12 galones solicitados.</p>
+                    </div>
+                  </div>
+                </article>
+                <article>
+                  <h2>Atención logística</h2>
+                  <div>
+                    <dl>
+                      <div>
+                        <dt>Solicitante</dt>
+                        <dd>Equipo de campo · San Isidro</dd>
+                      </div>
+                      <div>
+                        <dt>Material</dt>
+                        <dd>Pintura látex blanca</dd>
+                      </div>
+                      <div>
+                        <dt>Fecha requerida</dt>
+                        <dd>26 oct 2026</dd>
+                      </div>
+                    </dl>
+                    <button type="button" data-to="c11">Registrar despacho</button>
+                  </div>
+                </article>
+              </div>
+              <button type="button" data-to="@orderBack" data-value="backLabel">Volver a la bandeja</button>
+            </section>
+            <section id="c11" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
+              <h1 tabindex="-1">Registrar despacho</h1>
+              <p>Revisa el pedido y la observación antes de confirmar el cambio.</p>
+              <article>
+                <h2>Resumen de la actualización</h2>
+                <div>
+                  <dl>
+                    <div>
+                      <dt>Pedido y obra</dt>
+                      <dd>SOL-0247 · Oficinas San Isidro</dd>
+                    </div>
+                    <div>
+                      <dt>Material y cantidad</dt>
+                      <dd>Pintura látex blanca · 12 galones</dd>
+                    </div>
+                    <div>
+                      <dt>Estado actual</dt>
+                      <dd>En proceso</dd>
+                    </div>
+                    <div>
+                      <dt>Nuevo estado</dt>
+                      <dd>En tránsito</dd>
+                    </div>
+                    <div>
+                      <dt>Observación seleccionada</dt>
+                      <dd>
+                        <span data-value="draft">
+                        </span>
+                      </dd>
+                    </div>
+                  </dl>
+                  <button type="button" data-to="pick11">Cambiar observación</button>
+                  <div>
+                    <button type="button" data-to="d11">Cancelar</button>
+                    <button type="button" data-to="!o1:2">Confirmar cambio</button>
+                  </div>
+                </div>
+              </article>
+            </section>
+            <section id="pick11" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
+              <h1 tabindex="-1">Seleccionar observación</h1>
+              <p>SOL-0247 · Oficinas San Isidro</p>
+              <article>
+                <h2>Observación para en tránsito</h2>
+                <div>
+                  <p>Seleccionada · <strong data-value="draft"></strong></p>
+                  <button type="button" data-to="note:11:0">El material salió del almacén central.</button>
+                  <button type="button" data-to="note:11:1">Despacho coordinado con el residente.</button>
+                  <button type="button" data-to="note:11:2">Material cargado para su traslado.</button>
+                  <button type="button" data-to="other11">Otra observación</button>
+                  <button type="button" data-to="c11">Volver al resumen</button>
+                </div>
+              </article>
+            </section>
+            <section id="other11" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
+              <h1 tabindex="-1">Otra observación</h1>
+              <p>SOL-0247 · En tránsito</p>
+              <article>
+                <h2>Observación personalizada</h2>
+                <div>
+                  <p>Nota adicional para este pedido.</p>
+                  <label>Observación<textarea maxlength="300" rows="3" required>
+                    </textarea>
+                  </label>
+                  <div>
+                    <button type="button" data-to="note:11:custom">Usar observación</button>
+                    <button type="button" data-to="pick11">Cancelar</button>
+                  </div>
+                </div>
+              </article>
+            </section>
+            <section id="d12" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
+              <h1 tabindex="-1">SOL-0247 · Pintura látex blanca</h1>
+              <p>Oficinas San Isidro   /   Acabados · Nivel 01</p>
+              <span>En tránsito</span>
+              <div>
+                <article>
+                  <span>Cantidad vigente</span>
+                  <strong>12 galones</strong>
+                  <small>Pedido original</small>
+                </article>
+                <article>
+                  <span>Prioridad</span>
+                  <strong>Media</strong>
+                  <small>Fecha requerida · 26 oct 2026</small>
+                </article>
+                <article>
+                  <span>Estado del pedido</span>
+                  <strong>En tránsito</strong>
+                  <small>Seguimiento logístico</small>
+                </article>
+              </div>
+              <div>
+                <article>
+                  <h2>Historial del pedido</h2>
+                  <div>
+                    <div>
+                      <p>Despacho</p>
+                      <p>
+                        <span data-value="n11">El material salió del almacén central.</span>
+                      </p>
+                    </div>
+                    <div>
+                      <p>Atención</p>
+                      <p>
+                        <span data-value="n10">Pedido en preparación.</span>
+                      </p>
+                    </div>
+                    <div>
+                      <p>Registro · 19 oct</p>
+                      <p>12 galones solicitados.</p>
+                    </div>
+                  </div>
+                </article>
+                <article>
+                  <h2>Atención logística</h2>
+                  <div>
+                    <dl>
+                      <div>
+                        <dt>Solicitante</dt>
+                        <dd>Equipo de campo · San Isidro</dd>
+                      </div>
+                      <div>
+                        <dt>Material</dt>
+                        <dd>Pintura látex blanca</dd>
+                      </div>
+                      <div>
+                        <dt>Fecha requerida</dt>
+                        <dd>26 oct 2026</dd>
+                      </div>
+                    </dl>
+                    <button type="button" data-to="c12">Confirmar entrega</button>
+                  </div>
+                </article>
+              </div>
+              <button type="button" data-to="@orderBack" data-value="backLabel">Volver a la bandeja</button>
+            </section>
+            <section id="c12" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
+              <h1 tabindex="-1">Confirmar entrega</h1>
+              <p>Revisa el pedido y la observación antes de confirmar el cambio.</p>
+              <article>
+                <h2>Resumen de la actualización</h2>
+                <div>
+                  <dl>
+                    <div>
+                      <dt>Pedido y obra</dt>
+                      <dd>SOL-0247 · Oficinas San Isidro</dd>
+                    </div>
+                    <div>
+                      <dt>Material y cantidad</dt>
+                      <dd>Pintura látex blanca · 12 galones</dd>
+                    </div>
+                    <div>
+                      <dt>Estado actual</dt>
+                      <dd>En tránsito</dd>
+                    </div>
+                    <div>
+                      <dt>Nuevo estado</dt>
+                      <dd>Entregado</dd>
+                    </div>
+                    <div>
+                      <dt>Observación seleccionada</dt>
+                      <dd>
+                        <span data-value="draft">
+                        </span>
+                      </dd>
+                    </div>
+                  </dl>
+                  <button type="button" data-to="pick12">Cambiar observación</button>
+                  <div>
+                    <button type="button" data-to="d12">Cancelar</button>
+                    <button type="button" data-to="!o1:3">Confirmar cambio</button>
+                  </div>
+                </div>
+              </article>
+            </section>
+            <section id="pick12" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
+              <h1 tabindex="-1">Seleccionar observación</h1>
+              <p>SOL-0247 · Oficinas San Isidro</p>
+              <article>
+                <h2>Observación para entregado</h2>
+                <div>
+                  <p>Seleccionada · <strong data-value="draft"></strong></p>
+                  <button type="button" data-to="note:12:0">Entrega confirmada en obra.</button>
+                  <button type="button" data-to="note:12:1">Recepción verificada con el residente.</button>
+                  <button type="button" data-to="note:12:2">Cantidad recibida verificada en obra.</button>
+                  <button type="button" data-to="other12">Otra observación</button>
+                  <button type="button" data-to="c12">Volver al resumen</button>
+                </div>
+              </article>
+            </section>
+            <section id="other12" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
+              <h1 tabindex="-1">Otra observación</h1>
+              <p>SOL-0247 · Entregado</p>
+              <article>
+                <h2>Observación personalizada</h2>
+                <div>
+                  <p>Nota adicional para este pedido.</p>
+                  <label>Observación<textarea maxlength="300" rows="3" required>
+                    </textarea>
+                  </label>
+                  <div>
+                    <button type="button" data-to="note:12:custom">Usar observación</button>
+                    <button type="button" data-to="pick12">Cancelar</button>
+                  </div>
+                </div>
+              </article>
+            </section>
+            <section id="d13" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
+              <h1 tabindex="-1">SOL-0247 · Pintura látex blanca</h1>
+              <p>Oficinas San Isidro   /   Acabados · Nivel 01</p>
+              <span>Entregado</span>
+              <div>
+                <article>
+                  <span>Cantidad vigente</span>
+                  <strong>12 galones</strong>
+                  <small>Pedido original</small>
+                </article>
+                <article>
+                  <span>Prioridad</span>
+                  <strong>Media</strong>
+                  <small>Fecha requerida · 26 oct 2026</small>
+                </article>
+                <article>
+                  <span>Estado del pedido</span>
+                  <strong>Entregado</strong>
+                  <small>Seguimiento logístico</small>
+                </article>
+              </div>
+              <div>
+                <article>
+                  <h2>Historial del pedido</h2>
+                  <div>
+                    <div>
+                      <p>Entrega</p>
+                      <p>
+                        <span data-value="n12">Entrega confirmada en obra.</span>
+                      </p>
+                    </div>
+                    <div>
+                      <p>Despacho</p>
+                      <p>
+                        <span data-value="n11">El material salió del almacén central.</span>
+                      </p>
+                    </div>
+                    <div>
+                      <p>Atención</p>
+                      <p>
+                        <span data-value="n10">Pedido en preparación.</span>
+                      </p>
+                    </div>
+                    <div>
+                      <p>Registro · 19 oct</p>
+                      <p>12 galones solicitados.</p>
+                    </div>
+                  </div>
+                </article>
+                <article>
+                  <h2>Atención logística</h2>
+                  <div>
+                    <dl>
+                      <div>
+                        <dt>Solicitante</dt>
+                        <dd>Equipo de campo · San Isidro</dd>
+                      </div>
+                      <div>
+                        <dt>Material</dt>
+                        <dd>Pintura látex blanca</dd>
+                      </div>
+                      <div>
+                        <dt>Fecha requerida</dt>
+                        <dd>26 oct 2026</dd>
+                      </div>
+                    </dl>
+                    <span>Entrega confirmada</span>
+                  </div>
+                </article>
+              </div>
+              <button type="button" data-to="@orderBack" data-value="backLabel">Volver a la bandeja</button>
+            </section>
+            <section id="a0" data-role="a" data-ruta="Operaciones   /   Asignaciones">
+              <h1 tabindex="-1">Asignaciones de obra</h1>
+              <p>Administra el acceso del residente y conserva los registros del proyecto.</p>
+              <article>
+                <h2>Acceso de residentes</h2>
+                <div>
+                  <div>
+                    <table>
+                      <thead>
+                        <tr>
+                          <th scope="col">RESIDENTE</th>
+                          <th scope="col">OBRA</th>
+                          <th scope="col">ASIGNACIÓN</th>
+                          <th scope="col">ACCIÓN</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>Enrique Saucedo Ruiz</td>
+                          <td>Edificio Los Olivos</td>
+                          <td>Sin asignación</td>
+                          <td>
+                            <button type="button" data-to="ac0">Habilitar acceso</button>
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </article>
+              <div>
+                <article>
+                  <h2>Residente</h2>
+                  <div>
+                    <h3>Enrique Saucedo Ruiz</h3>
+                    <p>Personal de campo · Residente de obra</p>
+                    <button type="button" data-to="@resident">Consultar ficha</button>
+                  </div>
+                </article>
+                <article>
+                  <h2>Acceso por obra</h2>
+                  <div>
+                    <h3>Edificio Los Olivos</h3>
+                    <p>Obra sin acceso para este residente</p>
+                    <button type="button" data-to="@scope">Ver alcance del acceso</button>
+                  </div>
+                </article>
+              </div>
+            </section>
+            <section id="ac0" data-role="a" data-ruta="Operaciones   /   Asignaciones   /   Confirmación">
+              <h1 tabindex="-1">Habilitar acceso</h1>
+              <p>Comprueba el residente y la obra antes de aplicar la asignación.</p>
+              <article>
+                <h2>Confirmación de acceso</h2>
+                <div>
+                  <dl>
+                    <div>
+                      <dt>Residente</dt>
+                      <dd>Enrique Saucedo Ruiz</dd>
+                    </div>
+                    <div>
+                      <dt>Obra</dt>
+                      <dd>Edificio Los Olivos</dd>
+                    </div>
+                    <div>
+                      <dt>Resultado al confirmar</dt>
+                      <dd>Acceso habilitado en el siguiente ingreso</dd>
+                    </div>
+                  </dl>
+                  <p>Los avances, pedidos e incidencias de la obra se conservan para Gerencia.</p>
+                  <div>
+                    <button type="button" data-to="a0">Cancelar</button>
+                    <button type="button" data-to="!a:1">Confirmar asignación</button>
+                  </div>
+                </div>
+              </article>
+            </section>
+            <section id="a1" data-role="a" data-ruta="Operaciones   /   Asignaciones">
+              <h1 tabindex="-1">Asignaciones de obra</h1>
+              <p>Administra el acceso del residente y conserva los registros del proyecto.</p>
+              <article>
+                <h2>Acceso de residentes</h2>
+                <div>
+                  <div>
+                    <table>
+                      <thead>
+                        <tr>
+                          <th scope="col">RESIDENTE</th>
+                          <th scope="col">OBRA</th>
+                          <th scope="col">ASIGNACIÓN</th>
+                          <th scope="col">ACCIÓN</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>Enrique Saucedo Ruiz</td>
+                          <td>Edificio Los Olivos</td>
+                          <td>Vigente</td>
+                          <td>
+                            <button type="button" data-to="ac1">Retirar asignación</button>
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </article>
+              <div>
+                <article>
+                  <h2>Residente</h2>
+                  <div>
+                    <h3>Enrique Saucedo Ruiz</h3>
+                    <p>Personal de campo · Residente de obra</p>
+                    <button type="button" data-to="@resident">Consultar ficha</button>
+                  </div>
+                </article>
+                <article>
+                  <h2>Acceso por obra</h2>
+                  <div>
+                    <h3>Edificio Los Olivos</h3>
+                    <p>Asignación vigente para el próximo ingreso</p>
+                    <button type="button" data-to="@scope">Ver alcance del acceso</button>
+                  </div>
+                </article>
+              </div>
+            </section>
+            <section id="ac1" data-role="a" data-ruta="Operaciones   /   Asignaciones   /   Confirmación">
+              <h1 tabindex="-1">Retirar asignación</h1>
+              <p>Comprueba el residente y la obra antes de aplicar la asignación.</p>
+              <article>
+                <h2>Confirmación de acceso</h2>
+                <div>
+                  <dl>
+                    <div>
+                      <dt>Residente</dt>
+                      <dd>Enrique Saucedo Ruiz</dd>
+                    </div>
+                    <div>
+                      <dt>Obra</dt>
+                      <dd>Edificio Los Olivos</dd>
+                    </div>
+                    <div>
+                      <dt>Resultado al confirmar</dt>
+                      <dd>Sin acceso en el siguiente ingreso</dd>
+                    </div>
+                  </dl>
+                  <p>Los avances, pedidos e incidencias de la obra se conservan para Gerencia.</p>
+                  <div>
+                    <button type="button" data-to="a1">Cancelar</button>
+                    <button type="button" data-to="!a:0">Confirmar retiro</button>
+                  </div>
+                </div>
+              </article>
+            </section>
+            <section id="ga" data-role="g" data-ruta="Operaciones   /   Avances por partida">
+              <h1 tabindex="-1">Avances por partida</h1>
+              <p>Revisa la jornada vigente de cada partida y abre su historial de mediciones.</p>
+              <div>
+                <article>
+                  <h2>Edificio Los Olivos</h2>
+                  <div>
+                    <h3>Losa de concreto · Nivel 02</h3>
+                    <p>Avance vigente · martes 20 oct</p>
+                    <strong>45 %</strong>
+                    <progress aria-label="Avance de partida" value="45" max="100">
+                    </progress>
+                    <button type="button" data-to="g3ga">Consultar historial</button>
+                  </div>
+                </article>
+                <article>
+                  <h2>Oficinas San Isidro</h2>
+                  <div>
+                    <h3>Acabados · Nivel 01</h3>
+                    <p>Avance vigente · martes 20 oct</p>
+                    <strong>60 %</strong>
+                    <progress aria-label="Avance de partida" value="45" max="100">
+                    </progress>
+                    <button type="button" data-to="g4ga">Consultar historial</button>
+                  </div>
+                </article>
+              </div>
+            </section>
+            <section id="gs" data-role="g" data-ruta="Operaciones   /   Solicitudes">
+              <h1 tabindex="-1">Solicitudes por obra</h1>
+              <p>Consulta los pedidos, su estado y el monto estimado para la partida.</p>
+              <article>
+                <h2>Pedidos de materiales</h2>
+                <div>
+                  <div>
+                    <table>
+                      <thead>
+                        <tr>
+                          <th scope="col">PEDIDO</th>
+                          <th scope="col">OBRA</th>
+                          <th scope="col">CANTIDAD VIGENTE</th>
+                          <th scope="col">ESTADO</th>
+                          <th scope="col">ESTIMACIÓN</th>
+                          <th scope="col">PARTIDA</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>SOL-0248</td>
+                          <td>Edificio Los Olivos</td>
+                          <td>70 bolsas</td>
+                          <td>
+                            <span data-value="o0">Pendiente</span>
+                          </td>
+                          <td>S/ 2 100</td>
+                          <td>
+                            <button type="button" data-to="g3gs">Consultar partida</button>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td>SOL-0247</td>
+                          <td>Oficinas San Isidro</td>
+                          <td>12 galones</td>
+                          <td>
+                            <span data-value="o1">Pendiente</span>
+                          </td>
+                          <td>S/ 780</td>
+                          <td>
+                            <button type="button" data-to="g4gs">Consultar partida</button>
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </article>
+            </section>
+            <section id="ls" data-role="l" data-ruta="Operaciones   /   Seguimiento">
+              <h1 tabindex="-1">Seguimiento de pedidos</h1>
+              <p>Consulta el estado de cada envío y su fecha requerida.</p>
+              <div>
+                <article>
+                  <h2>SOL-0248 · Edificio Los Olivos</h2>
+                  <div>
+                    <span>
+                      <span data-value="o0">Pendiente</span>
+                    </span>
+                    <h3>Cemento Portland tipo I</h3>
+                    <p>70 bolsas   ·   Requerido el 22 oct 2026</p>
+                    <button type="button" data-to="@o0">Ver historial del pedido</button>
+                  </div>
+                </article>
+                <article>
+                  <h2>SOL-0247 · Oficinas San Isidro</h2>
+                  <div>
+                    <span>
+                      <span data-value="o1">Pendiente</span>
+                    </span>
+                    <h3>Pintura látex blanca</h3>
+                    <p>12 galones   ·   Requerido el 26 oct 2026</p>
+                    <button type="button" data-to="@o1">Ver historial del pedido</button>
+                  </div>
+                </article>
+              </div>
+            </section>
+            <section id="lp" data-role="l" data-ruta="Operaciones   /   Prioridades">
+              <h1 tabindex="-1">Prioridades de atención</h1>
+              <p>Compara la fecha requerida y la prioridad antes de atender un pedido.</p>
+              <div>
+                <article>
+                  <h2>Prioridad crítica</h2>
+                  <div>
+                    <span>Crítica</span>
+                    <h3>SOL-0248 · Cemento Portland tipo I</h3>
+                    <dl>
+                      <div>
+                        <dt>Obra</dt>
+                        <dd>Edificio Los Olivos</dd>
+                      </div>
+                      <div>
+                        <dt>Requerido el</dt>
+                        <dd>22 oct 2026</dd>
+                      </div>
+                    </dl>
+                    <button type="button" data-to="@o0">Revisar pedido</button>
+                  </div>
+                </article>
+                <article>
+                  <h2>Prioridad media</h2>
+                  <div>
+                    <span>Media</span>
+                    <h3>SOL-0247 · Pintura látex blanca</h3>
+                    <dl>
+                      <div>
+                        <dt>Obra</dt>
+                        <dd>Oficinas San Isidro</dd>
+                      </div>
+                      <div>
+                        <dt>Requerido el</dt>
+                        <dd>26 oct 2026</dd>
+                      </div>
+                    </dl>
+                    <button type="button" data-to="@o1">Revisar pedido</button>
+                  </div>
+                </article>
+              </div>
+            </section>
+            <section id="lc" data-role="l" data-ruta="Operaciones   /   Pedidos corregidos">
+              <h1 tabindex="-1">Pedidos corregidos</h1>
+              <p>Comprueba qué cambió antes de preparar el material.</p>
+              <article>
+                <h2>Corrección de cantidad · SOL-0248</h2>
+                <div>
+                  <div>
+                    <table>
+                      <thead>
+                        <tr>
+                          <th scope="col">FECHA DEL CAMBIO</th>
+                          <th scope="col">MATERIAL</th>
+                          <th scope="col">ANTERIOR</th>
+                          <th scope="col">VIGENTE</th>
+                          <th scope="col">UNIDAD</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>20 oct 2026</td>
+                          <td>Cemento Portland tipo I</td>
+                          <td>80</td>
+                          <td>70</td>
+                          <td>Bolsas</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <button type="button" data-to="@o0">Abrir pedido</button>
+                </div>
+              </article>
+              <article>
+                <h2>Origen del pedido</h2>
+                <div>
+                  <dl>
+                    <div>
+                      <dt>Obra</dt>
+                      <dd>Edificio Los Olivos</dd>
+                    </div>
+                    <div>
+                      <dt>Partida</dt>
+                      <dd>Losa de concreto · Nivel 02</dd>
+                    </div>
+                    <div>
+                      <dt>Solicitante</dt>
+                      <dd>Enrique Saucedo Ruiz</dd>
+                    </div>
+                  </dl>
+                </div>
+              </article>
+            </section>
+            <section id="lcQueue" data-role="l" data-ruta="Operaciones   /   Pedidos corregidos">
+              <h1 tabindex="-1">Pedidos corregidos</h1>
+              <p>Comprueba qué cambió antes de preparar el material.</p>
+              <article>
+                <h2>Corrección de cantidad · SOL-0248</h2>
+                <div>
+                  <div>
+                    <table>
+                      <thead>
+                        <tr>
+                          <th scope="col">FECHA DEL CAMBIO</th>
+                          <th scope="col">MATERIAL</th>
+                          <th scope="col">ANTERIOR</th>
+                          <th scope="col">VIGENTE</th>
+                          <th scope="col">UNIDAD</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>20 oct 2026</td>
+                          <td>Cemento Portland tipo I</td>
+                          <td>80</td>
+                          <td>70</td>
+                          <td>Bolsas</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <button type="button" data-to="@o0">Abrir pedido</button>
+                </div>
+              </article>
+              <article>
+                <h2>Origen del pedido</h2>
+                <div>
+                  <dl>
+                    <div>
+                      <dt>Obra</dt>
+                      <dd>Edificio Los Olivos</dd>
+                    </div>
+                    <div>
+                      <dt>Partida</dt>
+                      <dd>Losa de concreto · Nivel 02</dd>
+                    </div>
+                    <div>
+                      <dt>Solicitante</dt>
+                      <dd>Enrique Saucedo Ruiz</dd>
+                    </div>
+                  </dl>
+                </div>
+              </article>
+              <button type="button" data-to="@queue">Volver a la bandeja</button>
+            </section>
+            <section id="resident0" data-role="a" data-ruta="Operaciones   /   Residentes">
+              <h1 tabindex="-1">Residentes</h1>
+              <p>Consulta las obras que el residente tiene habilitadas.</p>
+              <div>
+                <article>
+                  <h2>Ficha del residente</h2>
+                  <div>
+                    <h3>ES</h3>
+                    <h3>Enrique Saucedo Ruiz</h3>
+                    <p>Residente de obra · Campo</p>
+                    <span>Sin asignación</span>
+                  </div>
+                </article>
+                <article>
+                  <h2>Obras asignadas</h2>
+                  <div>
+                    <h3>Sin obras asignadas</h3>
+                    <p>El residente podrá ingresar a la obra al confirmar su asignación.</p>
+                    <button type="button" data-to="@admin">Asignar obra</button>
+                  </div>
+                </article>
+              </div>
+            </section>
+            <section id="scope0" data-role="a" data-ruta="Operaciones   /   Acceso por obra">
+              <h1 tabindex="-1">Acceso por obra</h1>
+              <p>Comprueba qué acceso tiene el residente al volver a ingresar.</p>
+              <article>
+                <h2>Edificio Los Olivos</h2>
+                <div>
+                  <dl>
+                    <div>
+                      <dt>Residente</dt>
+                      <dd>Enrique Saucedo Ruiz</dd>
+                    </div>
+                    <div>
+                      <dt>Acceso en el siguiente ingreso</dt>
+                      <dd>Sin acceso a esta obra</dd>
+                    </div>
+                    <div>
+                      <dt>Asignación</dt>
+                      <dd>Sin asignación</dd>
+                    </div>
+                  </dl>
+                  <button type="button" data-to="@admin">Gestionar asignación</button>
+                </div>
+              </article>
+              <article>
+                <h2>Alcance de la asignación</h2>
+                <div>
+                  <dl>
+                    <div>
+                      <dt>Actividades del residente</dt>
+                      <dd>Esta obra no aparecerá entre sus obras asignadas.</dd>
+                    </div>
+                    <div>
+                      <dt>Al retirar el acceso</dt>
+                      <dd>Gerencia conserva los avances, pedidos e incidencias anteriores.</dd>
+                    </div>
+                  </dl>
+                </div>
+              </article>
+            </section>
+            <section id="resident1" data-role="a" data-ruta="Operaciones   /   Residentes">
+              <h1 tabindex="-1">Residentes</h1>
+              <p>Consulta las obras que el residente tiene habilitadas.</p>
+              <div>
+                <article>
+                  <h2>Ficha del residente</h2>
+                  <div>
+                    <h3>ES</h3>
+                    <h3>Enrique Saucedo Ruiz</h3>
+                    <p>Residente de obra · Campo</p>
+                    <span>Con asignación</span>
+                  </div>
+                </article>
+                <article>
+                  <h2>Obras asignadas</h2>
+                  <div>
+                    <div>
+                      <table>
+                        <thead>
+                          <tr>
+                            <th scope="col">OBRA</th>
+                            <th scope="col">ACCESO</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td>Edificio Los Olivos</td>
+                            <td>Vigente</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
+                    <button type="button" data-to="@admin">Revisar asignación</button>
+                  </div>
+                </article>
+              </div>
+            </section>
+            <section id="scope1" data-role="a" data-ruta="Operaciones   /   Acceso por obra">
+              <h1 tabindex="-1">Acceso por obra</h1>
+              <p>Comprueba qué acceso tiene el residente al volver a ingresar.</p>
+              <article>
+                <h2>Edificio Los Olivos</h2>
+                <div>
+                  <dl>
+                    <div>
+                      <dt>Residente</dt>
+                      <dd>Enrique Saucedo Ruiz</dd>
+                    </div>
+                    <div>
+                      <dt>Acceso en el siguiente ingreso</dt>
+                      <dd>Puede consultar y registrar en esta obra</dd>
+                    </div>
+                    <div>
+                      <dt>Asignación</dt>
+                      <dd>Vigente</dd>
+                    </div>
+                  </dl>
+                  <button type="button" data-to="@admin">Gestionar asignación</button>
+                </div>
+              </article>
+              <article>
+                <h2>Alcance de la asignación</h2>
+                <div>
+                  <dl>
+                    <div>
+                      <dt>Actividades del residente</dt>
+                      <dd>Puede consultar y registrar avances, solicitudes e incidencias.</dd>
+                    </div>
+                    <div>
+                      <dt>Al retirar el acceso</dt>
+                      <dd>Gerencia conserva los avances, pedidos e incidencias anteriores.</dd>
+                    </div>
+                  </dl>
+                </div>
+              </article>
+            </section>
+          </main>
+          <footer>CSIALSA · Operaciones de campo y oficina <span>Datos de demostración</span>
+          </footer>
+        </div>
+      </div>
+    </div><button id="abrir-ajustes" aria-label="Abrir perfiles de accesibilidad">Accesibilidad
+    </button>
+    <dialog open id="ajustes" aria-labelledby="titulo-ajustes">
+      <header><h2 id="titulo-ajustes">Perfiles de accesibilidad</h2><button id="cerrar-ajustes" aria-label="Cerrar accesibilidad">×</button></header>
+      <div>
+        <button id="volver-perfiles">‹ Volver a perfiles</button>
+        <section id="perfiles">
+          <button data-perfil="colores"><b aria-hidden="true">◐</b><span>Daltonismo<small>Intensidad de los colores y contraste</small></span> ›</button>
+          <button data-perfil="vision"><b aria-hidden="true">Aa</b><span>Visión baja<small>Tamaño de letra, cursor y saturación</small></span> ›</button>
+          <label><span id="icono-modo" aria-hidden="true">☀</span> Modo oscuro <input type="checkbox" id="oscuro" role="switch"></label>
+        </section>
+        <section id="colores">
+          <label>Intensidad de los colores <output for="intensidad"></output><input id="intensidad" type="range" min="50" max="150" step="10" value="100"></label>
+          <label>Contraste <output for="contraste"></output><input id="contraste" type="range" min="100" max="150" step="10" value="100"></label>
+        </section>
+        <section id="vision">
+          <label>Tamaño de letra <output for="letra"></output><span aria-hidden="true"><i>A</i><i>A</i><i>A</i></span><input id="letra" type="range" min="100" max="200" step="25" value="100"></label>
+          <label>Tamaño del cursor <output for="cursor"></output><span aria-hidden="true"><i></i><i></i><i></i></span><input id="cursor" type="range" min="1" max="3" value="1"></label>
+          <label>Saturación de los colores<select id="saturacion"><option value="75">Baja</option><option value="100" selected>Media</option><option value="125">Alta</option></select></label>
+        </section>
+        <button id="restablecer">Restablecer ajustes</button>
+        <button id="predeterminados">Ajustes predeterminados</button>
+        <p id="aviso" role="status"></p>
+      </div>
+    </dialog>
+  </body>
+</html>
