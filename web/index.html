@@ -1792,10 +1792,10 @@
             </section>
             <section id="c00" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
               <h1 tabindex="-1">Iniciar atención</h1>
-              <p>Revisa el pedido y la observación antes de confirmar el cambio.</p>
-              <article>
+              <p class="descripcion">Revisa el pedido y la observación antes de confirmar el cambio.</p>
+              <article class="tarjeta">
                 <h2>Resumen de la actualización</h2>
-                <div>
+                <div class="cuerpo">
                   <dl>
                     <div>
                       <dt>Pedido y obra</dt>
@@ -1821,42 +1821,42 @@
                       </dd>
                     </div>
                   </dl>
-                  <button type="button" data-to="pick00">Cambiar observación</button>
-                  <div>
-                    <button type="button" data-to="d00">Cancelar</button>
-                    <button type="button" data-to="!o0:1">Confirmar cambio</button>
+                  <button type="button" class="accion" data-to="pick00">Cambiar observación</button>
+                  <div class="fila">
+                    <button type="button" class="secundario" data-to="d00">Cancelar</button>
+                    <button type="button" class="accion" data-to="!o0:1">Confirmar cambio</button>
                   </div>
                 </div>
               </article>
             </section>
             <section id="pick00" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
               <h1 tabindex="-1">Seleccionar observación</h1>
-              <p>SOL-0248 · Edificio Los Olivos</p>
-              <article>
+              <p class="descripcion">SOL-0248 · Edificio Los Olivos</p>
+              <article class="tarjeta">
                 <h2>Observación para en proceso</h2>
-                <div>
+                <div class="cuerpo">
                   <p>Seleccionada · <strong data-value="draft"></strong></p>
-                  <button type="button" data-to="note:00:0">Pedido en preparación en almacén.</button>
-                  <button type="button" data-to="note:00:1">Disponibilidad del material en verificación.</button>
-                  <button type="button" data-to="note:00:2">Cantidad corregida verificada: 70 bolsas.</button>
-                  <button type="button" data-to="other00">Otra observación</button>
-                  <button type="button" data-to="c00">Volver al resumen</button>
+                  <button type="button" class="secundario" data-to="note:00:0">Pedido en preparación en almacén.</button>
+                  <button type="button" class="secundario" data-to="note:00:1">Disponibilidad del material en verificación.</button>
+                  <button type="button" class="secundario" data-to="note:00:2">Cantidad corregida verificada: 70 bolsas.</button>
+                  <button type="button" class="secundario" data-to="other00">Otra observación</button>
+                  <button type="button" class="accion" data-to="c00">Volver al resumen</button>
                 </div>
               </article>
             </section>
             <section id="other00" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
               <h1 tabindex="-1">Otra observación</h1>
-              <p>SOL-0248 · En proceso</p>
-              <article>
+              <p class="descripcion">SOL-0248 · En proceso</p>
+              <article class="tarjeta">
                 <h2>Observación personalizada</h2>
-                <div>
+                <div class="cuerpo">
                   <p>Nota adicional para este pedido.</p>
                   <label>Observación<textarea maxlength="300" rows="3" required>
                     </textarea>
                   </label>
-                  <div>
-                    <button type="button" data-to="note:00:custom">Usar observación</button>
-                    <button type="button" data-to="pick00">Cancelar</button>
+                  <div class="fila">
+                    <button type="button" class="accion" data-to="note:00:custom">Usar observación</button>
+                    <button type="button" class="secundario" data-to="pick00">Cancelar</button>
                   </div>
                 </div>
               </article>
@@ -1927,10 +1927,10 @@
             </section>
             <section id="c01" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
               <h1 tabindex="-1">Registrar despacho</h1>
-              <p>Revisa el pedido y la observación antes de confirmar el cambio.</p>
-              <article>
+              <p class="descripcion">Revisa el pedido y la observación antes de confirmar el cambio.</p>
+              <article class="tarjeta">
                 <h2>Resumen de la actualización</h2>
-                <div>
+                <div class="cuerpo">
                   <dl>
                     <div>
                       <dt>Pedido y obra</dt>
@@ -1956,42 +1956,42 @@
                       </dd>
                     </div>
                   </dl>
-                  <button type="button" data-to="pick01">Cambiar observación</button>
-                  <div>
-                    <button type="button" data-to="d01">Cancelar</button>
-                    <button type="button" data-to="!o0:2">Confirmar cambio</button>
+                  <button type="button" class="accion" data-to="pick01">Cambiar observación</button>
+                  <div class="fila">
+                    <button type="button" class="secundario" data-to="d01">Cancelar</button>
+                    <button type="button" class="accion" data-to="!o0:2">Confirmar cambio</button>
                   </div>
                 </div>
               </article>
             </section>
             <section id="pick01" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
               <h1 tabindex="-1">Seleccionar observación</h1>
-              <p>SOL-0248 · Edificio Los Olivos</p>
-              <article>
+              <p class="descripcion">SOL-0248 · Edificio Los Olivos</p>
+              <article class="tarjeta">
                 <h2>Observación para en tránsito</h2>
-                <div>
+                <div class="cuerpo">
                   <p>Seleccionada · <strong data-value="draft"></strong></p>
-                  <button type="button" data-to="note:01:0">Vehículo en ruta hacia el acceso principal.</button>
-                  <button type="button" data-to="note:01:1">Despacho coordinado con el residente.</button>
-                  <button type="button" data-to="note:01:2">Material cargado para su traslado.</button>
-                  <button type="button" data-to="other01">Otra observación</button>
-                  <button type="button" data-to="c01">Volver al resumen</button>
+                  <button type="button" class="secundario" data-to="note:01:0">Vehículo en ruta hacia el acceso principal.</button>
+                  <button type="button" class="secundario" data-to="note:01:1">Despacho coordinado con el residente.</button>
+                  <button type="button" class="secundario" data-to="note:01:2">Material cargado para su traslado.</button>
+                  <button type="button" class="secundario" data-to="other01">Otra observación</button>
+                  <button type="button" class="accion" data-to="c01">Volver al resumen</button>
                 </div>
               </article>
             </section>
             <section id="other01" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
               <h1 tabindex="-1">Otra observación</h1>
-              <p>SOL-0248 · En tránsito</p>
-              <article>
+              <p class="descripcion">SOL-0248 · En tránsito</p>
+              <article class="tarjeta">
                 <h2>Observación personalizada</h2>
-                <div>
+                <div class="cuerpo">
                   <p>Nota adicional para este pedido.</p>
                   <label>Observación<textarea maxlength="300" rows="3" required>
                     </textarea>
                   </label>
-                  <div>
-                    <button type="button" data-to="note:01:custom">Usar observación</button>
-                    <button type="button" data-to="pick01">Cancelar</button>
+                  <div class="fila">
+                    <button type="button" class="accion" data-to="note:01:custom">Usar observación</button>
+                    <button type="button" class="secundario" data-to="pick01">Cancelar</button>
                   </div>
                 </div>
               </article>
@@ -2068,10 +2068,10 @@
             </section>
             <section id="c02" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
               <h1 tabindex="-1">Confirmar entrega</h1>
-              <p>Revisa el pedido y la observación antes de confirmar el cambio.</p>
-              <article>
+              <p class="descripcion">Revisa el pedido y la observación antes de confirmar el cambio.</p>
+              <article class="tarjeta">
                 <h2>Resumen de la actualización</h2>
-                <div>
+                <div class="cuerpo">
                   <dl>
                     <div>
                       <dt>Pedido y obra</dt>
@@ -2097,42 +2097,42 @@
                       </dd>
                     </div>
                   </dl>
-                  <button type="button" data-to="pick02">Cambiar observación</button>
-                  <div>
-                    <button type="button" data-to="d02">Cancelar</button>
-                    <button type="button" data-to="!o0:3">Confirmar cambio</button>
+                  <button type="button" class="accion" data-to="pick02">Cambiar observación</button>
+                  <div class="fila">
+                    <button type="button" class="secundario" data-to="d02">Cancelar</button>
+                    <button type="button" class="accion" data-to="!o0:3">Confirmar cambio</button>
                   </div>
                 </div>
               </article>
             </section>
             <section id="pick02" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
               <h1 tabindex="-1">Seleccionar observación</h1>
-              <p>SOL-0248 · Edificio Los Olivos</p>
-              <article>
+              <p class="descripcion">SOL-0248 · Edificio Los Olivos</p>
+              <article class="tarjeta">
                 <h2>Observación para entregado</h2>
-                <div>
+                <div class="cuerpo">
                   <p>Seleccionada · <strong data-value="draft"></strong></p>
-                  <button type="button" data-to="note:02:0">Entrega confirmada en obra.</button>
-                  <button type="button" data-to="note:02:1">Recepción verificada con el residente.</button>
-                  <button type="button" data-to="note:02:2">Cantidad recibida verificada en obra.</button>
-                  <button type="button" data-to="other02">Otra observación</button>
-                  <button type="button" data-to="c02">Volver al resumen</button>
+                  <button type="button" class="secundario" data-to="note:02:0">Entrega confirmada en obra.</button>
+                  <button type="button" class="secundario" data-to="note:02:1">Recepción verificada con el residente.</button>
+                  <button type="button" class="secundario" data-to="note:02:2">Cantidad recibida verificada en obra.</button>
+                  <button type="button" class="secundario" data-to="other02">Otra observación</button>
+                  <button type="button" class="accion" data-to="c02">Volver al resumen</button>
                 </div>
               </article>
             </section>
             <section id="other02" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
               <h1 tabindex="-1">Otra observación</h1>
-              <p>SOL-0248 · Entregado</p>
-              <article>
+              <p class="descripcion">SOL-0248 · Entregado</p>
+              <article class="tarjeta">
                 <h2>Observación personalizada</h2>
-                <div>
+                <div class="cuerpo">
                   <p>Nota adicional para este pedido.</p>
                   <label>Observación<textarea maxlength="300" rows="3" required>
                     </textarea>
                   </label>
-                  <div>
-                    <button type="button" data-to="note:02:custom">Usar observación</button>
-                    <button type="button" data-to="pick02">Cancelar</button>
+                  <div class="fila">
+                    <button type="button" class="accion" data-to="note:02:custom">Usar observación</button>
+                    <button type="button" class="secundario" data-to="pick02">Cancelar</button>
                   </div>
                 </div>
               </article>
@@ -2269,10 +2269,10 @@
             </section>
             <section id="c10" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
               <h1 tabindex="-1">Iniciar atención</h1>
-              <p>Revisa el pedido y la observación antes de confirmar el cambio.</p>
-              <article>
+              <p class="descripcion">Revisa el pedido y la observación antes de confirmar el cambio.</p>
+              <article class="tarjeta">
                 <h2>Resumen de la actualización</h2>
-                <div>
+                <div class="cuerpo">
                   <dl>
                     <div>
                       <dt>Pedido y obra</dt>
@@ -2298,42 +2298,42 @@
                       </dd>
                     </div>
                   </dl>
-                  <button type="button" data-to="pick10">Cambiar observación</button>
-                  <div>
-                    <button type="button" data-to="d10">Cancelar</button>
-                    <button type="button" data-to="!o1:1">Confirmar cambio</button>
+                  <button type="button" class="accion" data-to="pick10">Cambiar observación</button>
+                  <div class="fila">
+                    <button type="button" class="secundario" data-to="d10">Cancelar</button>
+                    <button type="button" class="accion" data-to="!o1:1">Confirmar cambio</button>
                   </div>
                 </div>
               </article>
             </section>
             <section id="pick10" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
               <h1 tabindex="-1">Seleccionar observación</h1>
-              <p>SOL-0247 · Oficinas San Isidro</p>
-              <article>
+              <p class="descripcion">SOL-0247 · Oficinas San Isidro</p>
+              <article class="tarjeta">
                 <h2>Observación para en proceso</h2>
-                <div>
+                <div class="cuerpo">
                   <p>Seleccionada · <strong data-value="draft"></strong></p>
-                  <button type="button" data-to="note:10:0">Pedido en preparación en almacén.</button>
-                  <button type="button" data-to="note:10:1">Disponibilidad del material en verificación.</button>
-                  <button type="button" data-to="note:10:2">Cantidad verificada: 12 galones.</button>
-                  <button type="button" data-to="other10">Otra observación</button>
-                  <button type="button" data-to="c10">Volver al resumen</button>
+                  <button type="button" class="secundario" data-to="note:10:0">Pedido en preparación en almacén.</button>
+                  <button type="button" class="secundario" data-to="note:10:1">Disponibilidad del material en verificación.</button>
+                  <button type="button" class="secundario" data-to="note:10:2">Cantidad verificada: 12 galones.</button>
+                  <button type="button" class="secundario" data-to="other10">Otra observación</button>
+                  <button type="button" class="accion" data-to="c10">Volver al resumen</button>
                 </div>
               </article>
             </section>
             <section id="other10" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
               <h1 tabindex="-1">Otra observación</h1>
-              <p>SOL-0247 · En proceso</p>
-              <article>
+              <p class="descripcion">SOL-0247 · En proceso</p>
+              <article class="tarjeta">
                 <h2>Observación personalizada</h2>
-                <div>
+                <div class="cuerpo">
                   <p>Nota adicional para este pedido.</p>
                   <label>Observación<textarea maxlength="300" rows="3" required>
                     </textarea>
                   </label>
-                  <div>
-                    <button type="button" data-to="note:10:custom">Usar observación</button>
-                    <button type="button" data-to="pick10">Cancelar</button>
+                  <div class="fila">
+                    <button type="button" class="accion" data-to="note:10:custom">Usar observación</button>
+                    <button type="button" class="secundario" data-to="pick10">Cancelar</button>
                   </div>
                 </div>
               </article>
@@ -2400,10 +2400,10 @@
             </section>
             <section id="c11" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
               <h1 tabindex="-1">Registrar despacho</h1>
-              <p>Revisa el pedido y la observación antes de confirmar el cambio.</p>
-              <article>
+              <p class="descripcion">Revisa el pedido y la observación antes de confirmar el cambio.</p>
+              <article class="tarjeta">
                 <h2>Resumen de la actualización</h2>
-                <div>
+                <div class="cuerpo">
                   <dl>
                     <div>
                       <dt>Pedido y obra</dt>
@@ -2429,42 +2429,42 @@
                       </dd>
                     </div>
                   </dl>
-                  <button type="button" data-to="pick11">Cambiar observación</button>
-                  <div>
-                    <button type="button" data-to="d11">Cancelar</button>
-                    <button type="button" data-to="!o1:2">Confirmar cambio</button>
+                  <button type="button" class="accion" data-to="pick11">Cambiar observación</button>
+                  <div class="fila">
+                    <button type="button" class="secundario" data-to="d11">Cancelar</button>
+                    <button type="button" class="accion" data-to="!o1:2">Confirmar cambio</button>
                   </div>
                 </div>
               </article>
             </section>
             <section id="pick11" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
               <h1 tabindex="-1">Seleccionar observación</h1>
-              <p>SOL-0247 · Oficinas San Isidro</p>
-              <article>
+              <p class="descripcion">SOL-0247 · Oficinas San Isidro</p>
+              <article class="tarjeta">
                 <h2>Observación para en tránsito</h2>
-                <div>
+                <div class="cuerpo">
                   <p>Seleccionada · <strong data-value="draft"></strong></p>
-                  <button type="button" data-to="note:11:0">El material salió del almacén central.</button>
-                  <button type="button" data-to="note:11:1">Despacho coordinado con el residente.</button>
-                  <button type="button" data-to="note:11:2">Material cargado para su traslado.</button>
-                  <button type="button" data-to="other11">Otra observación</button>
-                  <button type="button" data-to="c11">Volver al resumen</button>
+                  <button type="button" class="secundario" data-to="note:11:0">El material salió del almacén central.</button>
+                  <button type="button" class="secundario" data-to="note:11:1">Despacho coordinado con el residente.</button>
+                  <button type="button" class="secundario" data-to="note:11:2">Material cargado para su traslado.</button>
+                  <button type="button" class="secundario" data-to="other11">Otra observación</button>
+                  <button type="button" class="accion" data-to="c11">Volver al resumen</button>
                 </div>
               </article>
             </section>
             <section id="other11" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
               <h1 tabindex="-1">Otra observación</h1>
-              <p>SOL-0247 · En tránsito</p>
-              <article>
+              <p class="descripcion">SOL-0247 · En tránsito</p>
+              <article class="tarjeta">
                 <h2>Observación personalizada</h2>
-                <div>
+                <div class="cuerpo">
                   <p>Nota adicional para este pedido.</p>
                   <label>Observación<textarea maxlength="300" rows="3" required>
                     </textarea>
                   </label>
-                  <div>
-                    <button type="button" data-to="note:11:custom">Usar observación</button>
-                    <button type="button" data-to="pick11">Cancelar</button>
+                  <div class="fila">
+                    <button type="button" class="accion" data-to="note:11:custom">Usar observación</button>
+                    <button type="button" class="secundario" data-to="pick11">Cancelar</button>
                   </div>
                 </div>
               </article>
@@ -2537,10 +2537,10 @@
             </section>
             <section id="c12" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
               <h1 tabindex="-1">Confirmar entrega</h1>
-              <p>Revisa el pedido y la observación antes de confirmar el cambio.</p>
-              <article>
+              <p class="descripcion">Revisa el pedido y la observación antes de confirmar el cambio.</p>
+              <article class="tarjeta">
                 <h2>Resumen de la actualización</h2>
-                <div>
+                <div class="cuerpo">
                   <dl>
                     <div>
                       <dt>Pedido y obra</dt>
@@ -2566,42 +2566,42 @@
                       </dd>
                     </div>
                   </dl>
-                  <button type="button" data-to="pick12">Cambiar observación</button>
-                  <div>
-                    <button type="button" data-to="d12">Cancelar</button>
-                    <button type="button" data-to="!o1:3">Confirmar cambio</button>
+                  <button type="button" class="accion" data-to="pick12">Cambiar observación</button>
+                  <div class="fila">
+                    <button type="button" class="secundario" data-to="d12">Cancelar</button>
+                    <button type="button" class="accion" data-to="!o1:3">Confirmar cambio</button>
                   </div>
                 </div>
               </article>
             </section>
             <section id="pick12" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
               <h1 tabindex="-1">Seleccionar observación</h1>
-              <p>SOL-0247 · Oficinas San Isidro</p>
-              <article>
+              <p class="descripcion">SOL-0247 · Oficinas San Isidro</p>
+              <article class="tarjeta">
                 <h2>Observación para entregado</h2>
-                <div>
+                <div class="cuerpo">
                   <p>Seleccionada · <strong data-value="draft"></strong></p>
-                  <button type="button" data-to="note:12:0">Entrega confirmada en obra.</button>
-                  <button type="button" data-to="note:12:1">Recepción verificada con el residente.</button>
-                  <button type="button" data-to="note:12:2">Cantidad recibida verificada en obra.</button>
-                  <button type="button" data-to="other12">Otra observación</button>
-                  <button type="button" data-to="c12">Volver al resumen</button>
+                  <button type="button" class="secundario" data-to="note:12:0">Entrega confirmada en obra.</button>
+                  <button type="button" class="secundario" data-to="note:12:1">Recepción verificada con el residente.</button>
+                  <button type="button" class="secundario" data-to="note:12:2">Cantidad recibida verificada en obra.</button>
+                  <button type="button" class="secundario" data-to="other12">Otra observación</button>
+                  <button type="button" class="accion" data-to="c12">Volver al resumen</button>
                 </div>
               </article>
             </section>
             <section id="other12" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
               <h1 tabindex="-1">Otra observación</h1>
-              <p>SOL-0247 · Entregado</p>
-              <article>
+              <p class="descripcion">SOL-0247 · Entregado</p>
+              <article class="tarjeta">
                 <h2>Observación personalizada</h2>
-                <div>
+                <div class="cuerpo">
                   <p>Nota adicional para este pedido.</p>
                   <label>Observación<textarea maxlength="300" rows="3" required>
                     </textarea>
                   </label>
-                  <div>
-                    <button type="button" data-to="note:12:custom">Usar observación</button>
-                    <button type="button" data-to="pick12">Cancelar</button>
+                  <div class="fila">
+                    <button type="button" class="accion" data-to="note:12:custom">Usar observación</button>
+                    <button type="button" class="secundario" data-to="pick12">Cancelar</button>
                   </div>
                 </div>
               </article>
