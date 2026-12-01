@@ -1,669 +1,657 @@
-<section id="g2" data-role="g" data-ruta="Operaciones   /   Obras   /   Oficinas San Isidro">
-              <div><h1 tabindex="-1">Oficinas San Isidro</h1><button type="button" data-to="g0">Volver a obras</button></div><p>Consulta las partidas y el seguimiento operativo del proyecto.</p>
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>CSIALSA · Campo</title>
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+    <script defer src="js/campo.js">
+    </script>
+    <script defer src="js/accesibilidad.js">
+    </script>
+  </head>
+  <body>
+    <div class="telefono">
+      <div id="aplicacion">
+        <header class="cabecera">
+          <strong>
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M3 16h18v4H3z M5 16v-3a7 7 0 0 1 5-6.7 M14 6.3a7 7 0 0 1 5 6.7v3 M10 11V4h4v7"/>
+            </svg> CSIALSA</strong>
+          <button id="abrir-ajustes" aria-label="Abrir perfiles de accesibilidad" aria-haspopup="dialog">
+            <svg aria-hidden="true" viewBox="0 0 32 32">
+              <circle cx="16" cy="6" r="3" fill="currentColor"/>
+              <path d="M5 11 Q16 15 27 11 M16 14 V19 M16 18 L10 28 M16 18 L22 28"/>
+            </svg>
+          </button>
+          <button id="salir" hidden aria-label="Salir de la demostración">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M10 4H4v16h6 M9 12h12m-4-4 4 4-4 4"/>
+            </svg>
+          </button>
+        </header>
+        <main>
+          <button id="volver" hidden>‹ Volver</button>
+          <section id="inicio">
+            <h1 tabindex="-1">Preparar demostración</h1>
+            <p class="subtitulo">Selecciona la situación con la que deseas ingresar.</p>
+            <img class="obra" src="img/obra.jpg" alt="Construcción de Edificio Los Olivos">
+            <div class="residente">
+              <b>ES</b>
               <div>
-                <article>
-                  <span>Partidas en seguimiento</span>
-                  <strong>1</strong>
-                  <small>Acabados · Nivel 01</small>
-                </article>
-                <article>
-                  <span>Solicitudes registradas</span>
-                  <strong>1</strong>
-                  <small>SOL-0247</small>
-                </article>
-                <article>
-                  <span>Incidencias registradas</span>
-                  <strong>0</strong>
-                  <small>Sin reportes</small>
-                </article>
+                <strong>Enrique Saucedo Ruiz</strong>
+                <small>Residente de obra</small>
               </div>
-              <article>
-                <h2>Partidas de obra</h2>
-                <div>
-                  <div>
-                    <table>
-                      <thead>
-                        <tr>
-                          <th scope="col">PARTIDA</th>
-                          <th scope="col">AVANCE VIGENTE</th>
-                          <th scope="col">JORNADA</th>
-                          <th scope="col">PRESUPUESTO PREVISTO</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr>
-                          <td>Acabados · Nivel 01</td>
-                          <td>60 %</td>
-                          <td>Martes 20 oct</td>
-                          <td>S/ 1 400</td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-                  <button type="button" data-to="g4work">Ver detalle de partida</button>
-                </div>
-              </article>
-              <article>
-                <h2>Pedido de la obra</h2>
-                <div>
-                  <div>
-                    <h3>SOL-0247 · Pintura látex blanca</h3>
-                    <p>12 galones</p>
-                    <span>
-                      <span data-value="o1">Pendiente</span>
-                    </span>
-                    <button type="button" data-to="g4work">Consultar partida</button>
-                  </div>
-                </div>
-              </article>
-            </section>
-            <section id="g4work" data-role="g" data-ruta="Operaciones   /   Obras   /   Oficinas San Isidro   /   Partida">
-              <h1 tabindex="-1">Acabados · Nivel 01</h1>
-              <p>Oficinas San Isidro   /   Seguimiento de partida</p>
-              <div>
-                <article>
-                  <span>Avance vigente</span>
-                  <strong>60 %</strong>
-                  <small>Jornada · martes 20 oct 2026</small>
-                </article>
-                <article>
-                  <span>Monto estimado de pedidos</span>
-                  <strong>S/ 780</strong>
-                  <small>12 galones × S/ 65</small>
-                </article>
-                <article>
-                  <span>Presupuesto previsto</span>
-                  <strong>S/ 1 400</strong>
-                  <small>Presupuesto de la partida</small>
-                </article>
-              </div>
-              <article>
-                <h2>Historial de avances</h2>
-                <div>
-                  <div>
-                    <table>
-                      <thead>
-                        <tr>
-                          <th scope="col">JORNADA</th>
-                          <th scope="col">AVANCE</th>
-                          <th scope="col">VERSIÓN</th>
-                          <th scope="col">OBSERVACIÓN</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr>
-                          <td>20 oct · martes</td>
-                          <td>60 %</td>
-                          <td>Vigente</td>
-                          <td>Pintado de interiores.</td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-                </div>
-              </article>
-              <article>
-                <h2>Solicitudes de la partida</h2>
-                <div>
-                  <div>
-                    <table>
-                      <thead>
-                        <tr>
-                          <th scope="col">PEDIDO</th>
-                          <th scope="col">MATERIAL</th>
-                          <th scope="col">CANTIDAD</th>
-                          <th scope="col">ESTADO</th>
-                          <th scope="col">MONTO ESTIMADO</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr>
-                          <td>SOL-0247</td>
-                          <td>Pintura látex blanca</td>
-                          <td>12 galones</td>
-                          <td>
-                            <span data-value="o1">Pendiente</span>
-                          </td>
-                          <td>S/ 780</td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-                </div>
-              </article>
-              <button type="button" data-to="g2">Volver a la obra</button>
-            </section>
-            <section id="g4ga" data-role="g" data-ruta="Operaciones   /   Avances por partida   /   Oficinas San Isidro   /   Partida">
-              <h1 tabindex="-1">Acabados · Nivel 01</h1>
-              <p>Oficinas San Isidro   /   Seguimiento de partida</p>
-              <div>
-                <article>
-                  <span>Avance vigente</span>
-                  <strong>60 %</strong>
-                  <small>Jornada · martes 20 oct 2026</small>
-                </article>
-                <article>
-                  <span>Monto estimado de pedidos</span>
-                  <strong>S/ 780</strong>
-                  <small>12 galones × S/ 65</small>
-                </article>
-                <article>
-                  <span>Presupuesto previsto</span>
-                  <strong>S/ 1 400</strong>
-                  <small>Presupuesto de la partida</small>
-                </article>
-              </div>
-              <article>
-                <h2>Historial de avances</h2>
-                <div>
-                  <div>
-                    <table>
-                      <thead>
-                        <tr>
-                          <th scope="col">JORNADA</th>
-                          <th scope="col">AVANCE</th>
-                          <th scope="col">VERSIÓN</th>
-                          <th scope="col">OBSERVACIÓN</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr>
-                          <td>20 oct · martes</td>
-                          <td>60 %</td>
-                          <td>Vigente</td>
-                          <td>Pintado de interiores.</td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-                </div>
-              </article>
-              <article>
-                <h2>Solicitudes de la partida</h2>
-                <div>
-                  <div>
-                    <table>
-                      <thead>
-                        <tr>
-                          <th scope="col">PEDIDO</th>
-                          <th scope="col">MATERIAL</th>
-                          <th scope="col">CANTIDAD</th>
-                          <th scope="col">ESTADO</th>
-                          <th scope="col">MONTO ESTIMADO</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr>
-                          <td>SOL-0247</td>
-                          <td>Pintura látex blanca</td>
-                          <td>12 galones</td>
-                          <td>
-                            <span data-value="o1">Pendiente</span>
-                          </td>
-                          <td>S/ 780</td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-                </div>
-              </article>
-              <button type="button" data-to="ga">Volver a avances por partida</button>
-            </section>
-            <section id="g4gs" data-role="g" data-ruta="Operaciones   /   Solicitudes   /   Oficinas San Isidro   /   Partida">
-              <h1 tabindex="-1">Acabados · Nivel 01</h1>
-              <p>Oficinas San Isidro   /   Seguimiento de partida</p>
-              <div>
-                <article>
-                  <span>Avance vigente</span>
-                  <strong>60 %</strong>
-                  <small>Jornada · martes 20 oct 2026</small>
-                </article>
-                <article>
-                  <span>Monto estimado de pedidos</span>
-                  <strong>S/ 780</strong>
-                  <small>12 galones × S/ 65</small>
-                </article>
-                <article>
-                  <span>Presupuesto previsto</span>
-                  <strong>S/ 1 400</strong>
-                  <small>Presupuesto de la partida</small>
-                </article>
-              </div>
-              <article>
-                <h2>Historial de avances</h2>
-                <div>
-                  <div>
-                    <table>
-                      <thead>
-                        <tr>
-                          <th scope="col">JORNADA</th>
-                          <th scope="col">AVANCE</th>
-                          <th scope="col">VERSIÓN</th>
-                          <th scope="col">OBSERVACIÓN</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr>
-                          <td>20 oct · martes</td>
-                          <td>60 %</td>
-                          <td>Vigente</td>
-                          <td>Pintado de interiores.</td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-                </div>
-              </article>
-              <article>
-                <h2>Solicitudes de la partida</h2>
-                <div>
-                  <div>
-                    <table>
-                      <thead>
-                        <tr>
-                          <th scope="col">PEDIDO</th>
-                          <th scope="col">MATERIAL</th>
-                          <th scope="col">CANTIDAD</th>
-                          <th scope="col">ESTADO</th>
-                          <th scope="col">MONTO ESTIMADO</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr>
-                          <td>SOL-0247</td>
-                          <td>Pintura látex blanca</td>
-                          <td>12 galones</td>
-                          <td>
-                            <span data-value="o1">Pendiente</span>
-                          </td>
-                          <td>S/ 780</td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-                </div>
-              </article>
-              <button type="button" data-to="gs">Volver a solicitudes</button>
-            </section>
-            <section id="gi" data-role="g" data-ruta="Operaciones   /   Incidencias">
-              <h1 tabindex="-1">Incidencias</h1>
-              <p>Consulta los reportes de campo y su ubicación en la obra.</p>
-              <article>
-                <h2>Reportes de campo</h2>
-                <div>
-                  <h3>INC-0030 · Tramo de losa sin baranda</h3>
-                  <button type="button" data-to="incidentList">Ver detalle de incidencia</button>
-                  <p>Edificio Los Olivos · 20 oct 2026</p>
-                </div>
-              </article>
-            </section>
-            <section id="incidentWork" data-role="g" data-ruta="Operaciones   /   Obras   /   Edificio Los Olivos   /   INC-0030">
-              <h1 tabindex="-1">Detalle de incidencia</h1>
-              <p>Reporte de campo · Edificio Los Olivos</p>
-              <article>
-                <h2>INC-0030 · Tramo de losa sin baranda</h2>
-                <div>
-                  <dl>
-                    <div>
-                      <dt>Obra</dt>
-                      <dd>Edificio Los Olivos</dd>
-                    </div>
-                    <div>
-                      <dt>Ubicación</dt>
-                      <dd>Nivel 02 · Borde de losa, sector A</dd>
-                    </div>
-                    <div>
-                      <dt>Descripción</dt>
-                      <dd>Tramo sin baranda en el borde de la losa.</dd>
-                    </div>
-                    <div>
-                      <dt>Fecha y responsable</dt>
-                      <dd>20 oct 2026 · Enrique Saucedo Ruiz</dd>
-                    </div>
-                  </dl>
-                  <dl>
-                    <div>
-                      <dt>Partida</dt>
-                      <dd>Sin vincular</dd>
-                    </div>
-                    <div>
-                      <dt>Evidencia fotográfica</dt>
-                      <dd>Sin fotografía adjunta</dd>
-                    </div>
-                  </dl>
-                  <button type="button" data-to="g1">Volver a la obra</button>
-                </div>
-              </article>
-            </section>
-            <section id="incidentList" data-role="g" data-ruta="Operaciones   /   Incidencias   /   INC-0030">
-              <h1 tabindex="-1">Detalle de incidencia</h1>
-              <p>Reporte de campo · Edificio Los Olivos</p>
-              <article>
-                <h2>INC-0030 · Tramo de losa sin baranda</h2>
-                <div>
-                  <dl>
-                    <div>
-                      <dt>Obra</dt>
-                      <dd>Edificio Los Olivos</dd>
-                    </div>
-                    <div>
-                      <dt>Ubicación</dt>
-                      <dd>Nivel 02 · Borde de losa, sector A</dd>
-                    </div>
-                    <div>
-                      <dt>Descripción</dt>
-                      <dd>Tramo sin baranda en el borde de la losa.</dd>
-                    </div>
-                    <div>
-                      <dt>Fecha y responsable</dt>
-                      <dd>20 oct 2026 · Enrique Saucedo Ruiz</dd>
-                    </div>
-                  </dl>
-                  <dl>
-                    <div>
-                      <dt>Partida</dt>
-                      <dd>Sin vincular</dd>
-                    </div>
-                    <div>
-                      <dt>Evidencia fotográfica</dt>
-                      <dd>Sin fotografía adjunta</dd>
-                    </div>
-                  </dl>
-                  <button type="button" data-to="gi">Volver a incidencias</button>
-                </div>
-              </article>
-            </section>
-            <section id="l0" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
-              <h1 tabindex="-1">Bandeja de pedidos</h1>
-              <p>Localiza los pedidos por obra y prioridad para iniciar su atención.</p>
-              <article>
-                <h2>Pedidos de materiales</h2>
-                <div>
-                  <div><div><div>
-                        <p>Obra</p>
-                        <span aria-current="true">Todas las obras</span>
-                        <button type="button" data-to="queue10">Edificio Los Olivos</button>
-                        <button type="button" data-to="queue20">Oficinas San Isidro</button>
-                      </div><div>
-                        <p>Prioridad</p>
-                        <span aria-current="true">Todas</span>
-                        <button type="button" data-to="queue01">Crítica</button>
-                        <button type="button" data-to="queue02">Alta</button>
-                        <button type="button" data-to="queue03">Media</button>
-                        <button type="button" data-to="queue04">Baja</button>
-                      </div></div></div>
-                  <div>
-                    <table>
-                      <thead>
-                        <tr>
-                          <th scope="col">PEDIDO</th>
-                          <th scope="col">OBRA</th>
-                          <th scope="col">PRIORIDAD</th>
-                          <th scope="col">CANTIDAD</th>
-                          <th scope="col">ESTADO</th>
-                          <th scope="col">ACCIÓN</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr>
-                          <td>SOL-0248</td>
-                          <td>Edificio Los Olivos</td>
-                          <td>Crítica</td>
-                          <td>70 bolsas</td>
-                          <td>
-                            <span data-value="o0">Pendiente</span>
-                          </td>
-                          <td>
-                            <button type="button" data-to="@o0">Revisar pedido</button>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>SOL-0247</td>
-                          <td>Oficinas San Isidro</td>
-                          <td>Media</td>
-                          <td>12 galones</td>
-                          <td>
-                            <span data-value="o1">Pendiente</span>
-                          </td>
-                          <td>
-                            <button type="button" data-to="@o1">Revisar pedido</button>
-                          </td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-                </div>
-              </article>
-              <article>
-                <h2>Última corrección de cantidad</h2>
-                <div>
-                  <div>
-                    <p>SOL-0248 · Cemento Portland tipo I</p>
-                    <p>80 → 70 bolsas · 20 oct</p>
-                    <button type="button" data-to="lcQueue">Revisar corrección</button>
-                  </div>
-                </div>
-              </article>
-            </section>
-            <section id="queue01" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
-              <h1 tabindex="-1">Bandeja de pedidos</h1>
-              <p>Localiza los pedidos por obra y prioridad para iniciar su atención.</p>
-              <article>
-                <h2>Pedidos de materiales</h2>
-                <div>
-                  <div><div><div>
-                        <p>Obra</p>
-                        <span aria-current="true">Todas las obras</span>
-                        <button type="button" data-to="queue11">Edificio Los Olivos</button>
-                        <button type="button" data-to="queue21">Oficinas San Isidro</button>
-                      </div><div>
-                        <p>Prioridad</p>
-                        <button type="button" data-to="l0">Todas</button>
-                        <span aria-current="true">Crítica</span>
-                        <button type="button" data-to="queue02">Alta</button>
-                        <button type="button" data-to="queue03">Media</button>
-                        <button type="button" data-to="queue04">Baja</button>
-                      </div></div><button type="button" data-to="l0">Limpiar filtros</button>
-                  </div>
-                  <div>
-                    <table>
-                      <thead>
-                        <tr>
-                          <th scope="col">PEDIDO</th>
-                          <th scope="col">OBRA</th>
-                          <th scope="col">PRIORIDAD</th>
-                          <th scope="col">CANTIDAD</th>
-                          <th scope="col">ESTADO</th>
-                          <th scope="col">ACCIÓN</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr>
-                          <td>SOL-0248</td>
-                          <td>Edificio Los Olivos</td>
-                          <td>Crítica</td>
-                          <td>70 bolsas</td>
-                          <td>
-                            <span data-value="o0">Pendiente</span>
-                          </td>
-                          <td>
-                            <button type="button" data-to="@o0">Revisar pedido</button>
-                          </td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-                </div>
-              </article>
-              <article>
-                <h2>Última corrección de cantidad</h2>
-                <div>
-                  <div>
-                    <p>SOL-0248 · Cemento Portland tipo I</p>
-                    <p>80 → 70 bolsas · 20 oct</p>
-                    <button type="button" data-to="lcQueue">Revisar corrección</button>
-                  </div>
-                </div>
-              </article>
-            </section>
-            <section id="queue02" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
-              <h1 tabindex="-1">Bandeja de pedidos</h1>
-              <p>Localiza los pedidos por obra y prioridad para iniciar su atención.</p>
-              <article>
-                <h2>Pedidos de materiales</h2>
-                <div>
-                  <div><div><div>
-                        <p>Obra</p>
-                        <span aria-current="true">Todas las obras</span>
-                        <button type="button" data-to="queue12">Edificio Los Olivos</button>
-                        <button type="button" data-to="queue22">Oficinas San Isidro</button>
-                      </div><div>
-                        <p>Prioridad</p>
-                        <button type="button" data-to="l0">Todas</button>
-                        <button type="button" data-to="queue01">Crítica</button>
-                        <span aria-current="true">Alta</span>
-                        <button type="button" data-to="queue03">Media</button>
-                        <button type="button" data-to="queue04">Baja</button>
-                      </div></div><button type="button" data-to="l0">Limpiar filtros</button>
-                  </div>
-                  <div>
-                    <table>
-                      <thead>
-                        <tr>
-                          <th scope="col">PEDIDO</th>
-                          <th scope="col">OBRA</th>
-                          <th scope="col">PRIORIDAD</th>
-                          <th scope="col">CANTIDAD</th>
-                          <th scope="col">ESTADO</th>
-                          <th scope="col">ACCIÓN</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                      </tbody>
-                    </table>
-                  </div>
-                  <p>Sin pedidos para esta combinación de obra y prioridad.</p>
-                </div>
-              </article>
-              <article>
-                <h2>Última corrección de cantidad</h2>
-                <div>
-                  <div>
-                    <p>SOL-0248 · Cemento Portland tipo I</p>
-                    <p>80 → 70 bolsas · 20 oct</p>
-                    <button type="button" data-to="lcQueue">Revisar corrección</button>
-                  </div>
-                </div>
-              </article>
-            </section>
-            <section id="queue03" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
-              <h1 tabindex="-1">Bandeja de pedidos</h1>
-              <p>Localiza los pedidos por obra y prioridad para iniciar su atención.</p>
-              <article>
-                <h2>Pedidos de materiales</h2>
-                <div>
-                  <div><div><div>
-                        <p>Obra</p>
-                        <span aria-current="true">Todas las obras</span>
-                        <button type="button" data-to="queue13">Edificio Los Olivos</button>
-                        <button type="button" data-to="queue23">Oficinas San Isidro</button>
-                      </div><div>
-                        <p>Prioridad</p>
-                        <button type="button" data-to="l0">Todas</button>
-                        <button type="button" data-to="queue01">Crítica</button>
-                        <button type="button" data-to="queue02">Alta</button>
-                        <span aria-current="true">Media</span>
-                        <button type="button" data-to="queue04">Baja</button>
-                      </div></div><button type="button" data-to="l0">Limpiar filtros</button>
-                  </div>
-                  <div>
-                    <table>
-                      <thead>
-                        <tr>
-                          <th scope="col">PEDIDO</th>
-                          <th scope="col">OBRA</th>
-                          <th scope="col">PRIORIDAD</th>
-                          <th scope="col">CANTIDAD</th>
-                          <th scope="col">ESTADO</th>
-                          <th scope="col">ACCIÓN</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr>
-                          <td>SOL-0247</td>
-                          <td>Oficinas San Isidro</td>
-                          <td>Media</td>
-                          <td>12 galones</td>
-                          <td>
-                            <span data-value="o1">Pendiente</span>
-                          </td>
-                          <td>
-                            <button type="button" data-to="@o1">Revisar pedido</button>
-                          </td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-                </div>
-              </article>
-              <article>
-                <h2>Última corrección de cantidad</h2>
-                <div>
-                  <div>
-                    <p>SOL-0248 · Cemento Portland tipo I</p>
-                    <p>80 → 70 bolsas · 20 oct</p>
-                    <button type="button" data-to="lcQueue">Revisar corrección</button>
-                  </div>
-                </div>
-              </article>
-            </section>
-            <section id="queue04" data-role="l" data-ruta="Operaciones   /   Bandeja de pedidos">
-              <h1 tabindex="-1">Bandeja de pedidos</h1>
-              <p>Localiza los pedidos por obra y prioridad para iniciar su atención.</p>
-              <article>
-                <h2>Pedidos de materiales</h2>
-                <div>
-                  <div><div><div>
-                        <p>Obra</p>
-                        <span aria-current="true">Todas las obras</span>
-                        <button type="button" data-to="queue14">Edificio Los Olivos</button>
-                        <button type="button" data-to="queue24">Oficinas San Isidro</button>
-                      </div><div>
-                        <p>Prioridad</p>
-                        <button type="button" data-to="l0">Todas</button>
-                        <button type="button" data-to="queue01">Crítica</button>
-                        <button type="button" data-to="queue02">Alta</button>
-                        <button type="button" data-to="queue03">Media</button>
-                        <span aria-current="true">Baja</span>
-                      </div></div><button type="button" data-to="l0">Limpiar filtros</button>
-                  </div>
-                  <div>
-                    <table>
-                      <thead>
-                        <tr>
-                          <th scope="col">PEDIDO</th>
-                          <th scope="col">OBRA</th>
-                          <th scope="col">PRIORIDAD</th>
-                          <th scope="col">CANTIDAD</th>
-                          <th scope="col">ESTADO</th>
-                          <th scope="col">ACCIÓN</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                      </tbody>
-                    </table>
-                  </div>
-                  <p>Sin pedidos para esta combinación de obra y prioridad.</p>
-                </div>
-              </article>
-              <article>
-                <h2>Última corrección de cantidad</h2>
-                <div>
-                  <div>
-                    <p>SOL-0248 · Cemento Portland tipo I</p>
-                    <p>80 → 70 bolsas · 20 oct</p>
-                    <button type="button" data-to="lcQueue">Revisar corrección</button>
-                  </div>
-                </div>
-              </article>
-            </section>
+            </div>
+            <fieldset>
+              <legend class="visually-hidden">Situación de ingreso</legend>
+              <label class="opcion">
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 11l9-8 9 8 M5 10v11h14V10 M10 21v-7h4v7"/>
+                </svg>
+                <span>
+                  <strong>Obra asignada</strong>
+                  <small>Registrar pedidos, avances e incidencias.</small>
+                </span>
+                <input type="radio" name="caso" value="asignada" checked>
+              </label>
+              <label class="opcion">
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M12 3 2 21h20z M12 9v5m0 3v1"/>
+                </svg>
+                <span>
+                  <strong>Sin obra asignada</strong>
+                  <small>Ingresar como residente sin acceso vigente.</small>
+                </span>
+                <input type="radio" name="caso" value="sin" >
+              </label>
+            </fieldset>
+            <button type="button" data-accion="entrar" class="primario">Iniciar demostración</button>
+            <small>Cada ingreso inicia el caso elegido con datos de prueba.</small>
+          </section>
+          <section id="sinObra" hidden>
+            <h1 tabindex="-1">Mis obras</h1>
+            <p class="subtitulo">Enrique Saucedo Ruiz · Residente de obra</p>
+            <div class="dato">
+              <small>Obras asignadas</small>
+              <strong>Sin asignación vigente</strong>
+            </div>
+            <p>Administración debe asignarte una obra para registrar actividades.</p>
+            <button type="button" data-accion="salir" class="alternativa">Volver al acceso</button>
+          </section>
+          <section id="obra" data-area="obra" hidden>
+            <h1 tabindex="-1">Mi obra</h1>
+            <p class="subtitulo">Enrique Saucedo Ruiz · Residente de obra</p>
+            <img class="obra" src="img/obra.jpg" alt="Construcción de Edificio Los Olivos">
+            <h2>Edificio Los Olivos</h2>
+            <div class="dato">
+              <small>Partida en ejecución</small>
+              <strong>Losa de concreto · Nivel 02</strong>
+            </div>
+            <button type="button" data-accion="ultimo" class="dato">
+              <small>Avance físico acumulado</small>
+              <strong>
+                <span data-valor="ultimo">
+                </span>
+              </strong>
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M5 12h14m-6-6 6 6-6 6"/>
+              </svg>
+            </button>
+            <div class="dato">
+              <small>Última jornada registrada</small>
+              <strong>
+                <span data-valor="dia">
+                </span>
+              </strong>
+            </div>
+            <div class="dato">
+              <small>Actividad de la última jornada</small>
+              <strong>
+                <span data-valor="actividad">
+                </span>
+              </strong>
+            </div>
+          </section>
+          <section id="pedidos" data-area="pedidos" hidden>
+            <h1 tabindex="-1">Mis pedidos</h1>
+            <p class="subtitulo">Edificio Los Olivos</p>
+            <div id="listaPedidos">
+            </div>
+            <button type="button" data-accion="nuevoPedido" class="primario">Nueva solicitud</button>
+            <button type="button" data-accion="ejemplo" class="alternativa">Consultar envío de ejemplo</button>
+          </section>
+          <section id="pedidoForm" data-area="pedidos" hidden>
+            <h1 tabindex="-1">
+              <span data-valor="tituloPedido">
+              </span>
+            </h1>
+            <p class="subtitulo">Edificio Los Olivos</p>
+            <div class="dato">
+              <small>Partida asignada</small>
+              <strong>Losa de concreto · Nivel 02</strong>
+            </div>
+            <button type="button" data-accion="catalogo" class="dato">
+              <small>Insumo *</small>
+              <strong>
+                <span data-valor="material">
+                </span>
+              </strong>
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M5 12h14m-6-6 6 6-6 6"/>
+              </svg>
+            </button>
+            <button type="button" data-accion="bolsas" class="dato">
+              <small>Cantidad requerida *</small>
+              <strong>
+                <span data-valor="cantidad">
+                </span>
+              </strong>
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M5 12h14m-6-6 6 6-6 6"/>
+              </svg>
+            </button>
+            <button type="button" data-accion="fechaPedido" class="dato">
+              <small>Fecha requerida *</small>
+              <strong>
+                <span data-valor="fechaPedido">
+                </span>
+              </strong>
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M5 12h14m-6-6 6 6-6 6"/>
+              </svg>
+            </button>
+            <button type="button" data-accion="prioridad" class="dato">
+              <small>Prioridad *</small>
+              <strong>
+                <span data-valor="prioridad">
+                </span>
+              </strong>
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M5 12h14m-6-6 6 6-6 6"/>
+              </svg>
+            </button>
+            <button type="button" data-accion="revisarPedido" class="primario">Revisar solicitud</button>
+          </section>
+          <section id="catalogo" data-area="pedidos" hidden>
+            <h1 tabindex="-1">Seleccionar insumo</h1>
+            <p class="subtitulo">Losa de concreto · Nivel 02</p>
+            <label>Buscar por código o descripción<input class="form-control" id="buscar" type="search">
+            </label>
+            <button type="button" data-accion="cemento" class="dato">
+              <small>MAT-001 · Bolsa</small>
+              <strong>Cemento Portland tipo I</strong>
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M5 12h14m-6-6 6 6-6 6"/>
+              </svg>
+            </button>
+            <p id="sinResultado" hidden>Sin resultados.</p>
+          </section>
+          <section id="bolsas" data-area="pedidos" hidden>
+            <h1 tabindex="-1">Cantidad</h1>
+            <p class="subtitulo">Edificio Los Olivos</p>
+            <button type="button" data-accion="cantidad:20" class="alternativa">20 bolsas</button>
+            <button type="button" data-accion="cantidad:50" class="alternativa">50 bolsas</button>
+            <button type="button" data-accion="cantidad:70" class="alternativa">70 bolsas</button>
+            <button type="button" data-accion="cantidad:80" class="alternativa">80 bolsas</button>
+            <label>Otra cantidad de bolsas<input class="form-control" id="otraCantidad" type="number" min="1" step="1" required>
+            </label>
+            <button type="button" data-accion="guardarCantidad" class="primario">Usar cantidad</button>
+          </section>
+          <section id="fechaPedido" data-area="pedidos" hidden>
+            <h1 tabindex="-1">Fecha requerida</h1>
+            <p class="subtitulo">Edificio Los Olivos</p>
+            <label>Fecha de entrega<input class="form-control" id="fechaEntrega" type="date" required>
+            </label>
+            <button type="button" data-accion="guardarFecha" class="primario">Usar fecha</button>
+          </section>
+          <section id="prioridad" data-area="pedidos" hidden>
+            <h1 tabindex="-1">Prioridad</h1>
+            <p class="subtitulo">Edificio Los Olivos</p>
+            <button type="button" data-accion="prioridad:Crítica" class="alternativa">Crítica</button>
+            <button type="button" data-accion="prioridad:Alta" class="alternativa">Alta</button>
+            <button type="button" data-accion="prioridad:Media" class="alternativa">Media</button>
+            <button type="button" data-accion="prioridad:Baja" class="alternativa">Baja</button>
+          </section>
+          <section id="pedidoRevision" data-area="pedidos" hidden>
+            <h1 tabindex="-1">Revisar solicitud</h1>
+            <p class="subtitulo">Edificio Los Olivos</p>
+            <div id="resumenPedido">
+            </div>
+            <button type="button" data-accion="confirmarPedido" class="primario">Confirmar solicitud</button>
+          </section>
+          <section id="pedidoDetalle" data-area="pedidos" hidden>
+            <h1 tabindex="-1">
+              <span data-valor="codigoPedido">
+              </span>
+            </h1>
+            <p class="subtitulo">Edificio Los Olivos</p>
+            <div id="datosPedido">
+            </div>
+            <button type="button" data-accion="editarPedido" class="primario">Corregir pedido</button>
+            <button type="button" data-accion="histPedido" class="alternativa">Consultar historial</button>
+          </section>
+          <section id="histPedido" data-area="pedidos" hidden>
+            <h1 tabindex="-1">Historial del pedido</h1>
+            <p class="subtitulo">
+              <span data-valor="codigoPedido">
+              </span>
+            </p>
+            <div id="versionesPedido">
+            </div>
+          </section>
+          <section id="ejemplo" data-area="pedidos" hidden>
+            <h1 tabindex="-1">Seguimiento de ejemplo</h1>
+            <p class="subtitulo">SOL-0248 · Edificio Los Olivos</p>
+            <button type="button" data-accion="envio:En proceso" class="alternativa">En proceso</button>
+            <button type="button" data-accion="envio:En tránsito" class="alternativa">En tránsito</button>
+            <button type="button" data-accion="envio:Entregado" class="alternativa">Entregado</button>
+          </section>
+          <section id="fichaEnvio" data-area="pedidos" hidden>
+            <h1 tabindex="-1">SOL-0248</h1>
+            <p class="subtitulo">Edificio Los Olivos</p>
+            <div id="datosEnvio"></div>
+            <button type="button" data-accion="seguimiento" class="primario">Seguimiento logístico</button>
+            <button type="button" data-accion="histEnvio" class="alternativa">Consultar historial</button>
+            <button type="button" data-accion="ejemplo" class="alternativa">Ver seguimiento de ejemplo</button>
+          </section>
+          <section id="histEnvio" data-area="pedidos" hidden>
+            <h1 tabindex="-1">Historial del pedido</h1>
+            <p class="subtitulo">SOL-0248 · Edificio Los Olivos</p>
+            <div id="historialEnvio"></div>
+          </section>
+          <section id="envio" data-area="pedidos" hidden>
+            <h1 tabindex="-1">Seguimiento logístico</h1>
+            <p class="subtitulo">SOL-0248 · Edificio Los Olivos</p>
+            <div class="dato">
+              <small>Estado</small>
+              <strong>
+                <span data-valor="estadoEnvio">
+                </span>
+              </strong>
+            </div>
+            <div class="dato">
+              <small>Observación de Logística</small>
+              <strong>
+                <span data-valor="notaEnvio">
+                </span>
+              </strong>
+            </div>
+            <div class="dato">
+              <small>Cantidad vigente</small>
+              <strong>70 bolsas</strong>
+            </div>
+          </section>
+          <section id="avances" data-area="avances" hidden>
+            <h1 tabindex="-1">Avances de obra</h1>
+            <p class="subtitulo">Edificio Los Olivos</p>
+            <button class="resumen" data-accion="ultimo">
+              <strong>Losa de concreto · Nivel 02</strong>
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M5 12h14m-6-6 6 6-6 6"/>
+              </svg>
+              <small>Avance físico acumulado de la partida</small>
+              <b>
+                <span data-valor="ultimo">
+                </span>
+              </b>
+              <small>Última jornada registrada · <span data-valor="dia">
+                </span>
+              </small>
+            </button>
+            <button type="button" data-accion="jornada" class="primario">Registrar avance</button>
+            <button type="button" data-accion="histAvances" class="alternativa">Consultar historial</button>
+          </section>
+          <section id="jornada" data-area="avances" hidden>
+            <h1 tabindex="-1">Seleccionar jornada</h1>
+            <p class="subtitulo">Losa de concreto · Nivel 02</p>
+            <label>Fecha de la jornada<input class="form-control" id="fechaAvance" type="date" required>
+            </label>
+            <button type="button" data-accion="elegirJornada" class="primario">Continuar</button>
+          </section>
+          <section id="avanceForm" data-area="avances" hidden>
+            <h1 tabindex="-1">Registrar avance</h1>
+            <p class="subtitulo">
+              <span data-valor="jornada">
+              </span>
+            </p>
+            <div class="dato">
+              <small>Referencia de la jornada anterior</small>
+              <strong>
+                <span data-valor="referencia">
+                </span>
+              </strong>
+            </div>
+            <button type="button" data-accion="tarea" class="dato">
+              <small>Actividad ejecutada *</small>
+              <strong>
+                <span data-valor="tarea">
+                </span>
+              </strong>
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M5 12h14m-6-6 6 6-6 6"/>
+              </svg>
+            </button>
+            <button type="button" data-accion="porcentaje" class="dato">
+              <small>Avance físico acumulado *</small>
+              <strong>
+                <span data-valor="porcentaje">
+                </span>
+              </strong>
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M5 12h14m-6-6 6 6-6 6"/>
+              </svg>
+            </button>
+            <button type="button" data-accion="observacion" class="dato">
+              <small>Observación técnica</small>
+              <strong>
+                <span data-valor="observacion">
+                </span>
+              </strong>
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M5 12h14m-6-6 6 6-6 6"/>
+              </svg>
+            </button>
+            <button type="button" data-accion="revisarAvance" class="primario">Revisar avance</button>
+          </section>
+          <section id="tarea" data-area="avances" hidden>
+            <h1 tabindex="-1">Actividad ejecutada</h1>
+            <p class="subtitulo">Losa de concreto · Nivel 02</p>
+            <button type="button" data-accion="tarea:Vaciado de losa del nivel 02" class="alternativa">Vaciado de losa del nivel 02</button>
+            <button type="button" data-accion="tarea:Vaciado de concreto en sector A" class="alternativa">Vaciado de concreto en sector A</button>
+          </section>
+          <section id="porcentaje" data-area="avances" hidden>
+            <h1 tabindex="-1">Avance acumulado</h1>
+            <p class="subtitulo">Losa de concreto · Nivel 02</p>
+            <button type="button" data-accion="pct:45" class="alternativa">45 %</button>
+            <button type="button" data-accion="pct:48" class="alternativa">48 %</button>
+            <button type="button" data-accion="pct:50" class="alternativa">50 %</button>
+            <button type="button" data-accion="pct:100" class="alternativa">100 %</button>
+            <label>Otro porcentaje (%)<input class="form-control" id="otroPct" type="number" min="0" max="100" step="any" required>
+            </label>
+            <button type="button" data-accion="guardarPct" class="primario">Usar porcentaje</button>
+          </section>
+          <section id="observacion" data-area="avances" hidden>
+            <h1 tabindex="-1">Observación técnica</h1>
+            <p class="subtitulo">Losa de concreto · Nivel 02</p>
+            <label>Observación técnica<textarea class="form-control" id="textoObs" rows="4">
+              </textarea>
+            </label>
+            <button type="button" data-accion="guardarObs" class="primario">Confirmar observación</button>
+            <button type="button" data-accion="sinObs" class="alternativa">Sin observaciones</button>
+          </section>
+          <section id="revisionAvance" data-area="avances" hidden>
+            <h1 tabindex="-1">
+              <span data-valor="tituloRevision">
+              </span>
+            </h1>
+            <p class="subtitulo">
+              <span data-valor="jornada">
+              </span>
+            </p>
+            <div id="datosRevision">
+            </div>
+            <button type="button" data-accion="confirmarAvance" class="primario">Confirmar registro</button>
+          </section>
+          <section id="histAvances" data-area="avances" hidden>
+            <h1 tabindex="-1">Historial de avances</h1>
+            <p class="subtitulo">Losa de concreto · Nivel 02</p>
+            <div id="listaAvances">
+            </div>
+          </section>
+          <section id="reporte" data-area="avances" hidden>
+            <h1 tabindex="-1">Reporte de avance</h1>
+            <p class="subtitulo">
+              <span data-valor="identificador">
+              </span>
+            </p>
+            <div id="datosReporte">
+            </div>
+            <button type="button" data-accion="editarAvance" class="primario">Corregir avance</button>
+            <button type="button" data-accion="versiones" class="alternativa">Ver historial de cambios</button>
+          </section>
+          <section id="versiones" data-area="avances" hidden>
+            <h1 tabindex="-1">Historial del reporte</h1>
+            <p class="subtitulo">
+              <span data-valor="identificador">
+              </span>
+            </p>
+            <div id="cambios">
+            </div>
+          </section>
+          <section id="correccion" data-area="avances" hidden>
+            <h1 tabindex="-1">Corregir avance</h1>
+            <p class="subtitulo">
+              <span data-valor="identificador">
+              </span>
+            </p>
+            <div class="dato">
+              <small>Avance registrado</small>
+              <strong>
+                <span data-valor="vigente">
+                </span>
+              </strong>
+            </div>
+            <button type="button" data-accion="porcentaje" class="dato">
+              <small>Nuevo avance acumulado (%)</small>
+              <strong>
+                <span data-valor="porcentaje">
+                </span>
+              </strong>
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M5 12h14m-6-6 6 6-6 6"/>
+              </svg>
+            </button>
+            <button type="button" data-accion="motivo" class="dato">
+              <small>Motivo *</small>
+              <strong>
+                <span data-valor="motivo">
+                </span>
+              </strong>
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M5 12h14m-6-6 6 6-6 6"/>
+              </svg>
+            </button>
+            <button type="button" data-accion="revisarAvance" class="primario">Revisar corrección</button>
+          </section>
+          <section id="motivo" data-area="avances" hidden>
+            <h1 tabindex="-1">Motivo del cambio</h1>
+            <p class="subtitulo">
+              <span data-valor="identificador">
+              </span>
+            </p>
+            <button type="button" data-accion="motivo:Medición de campo revisada" class="alternativa">Medición de campo revisada</button>
+            <button type="button" data-accion="motivo:Ajuste tras verificar el metrado" class="alternativa">Ajuste tras verificar el metrado</button>
+            <label>Escribir otro motivo<textarea class="form-control" id="textoMotivo" rows="3">
+              </textarea>
+            </label>
+            <button type="button" data-accion="guardarMotivo" class="primario">Usar motivo</button>
+          </section>
+          <section id="incidencias" data-area="incidencias" hidden>
+            <h1 tabindex="-1">Incidencias</h1>
+            <p class="subtitulo">Edificio Los Olivos</p>
+            <div id="listaInc">
+            </div>
+            <button type="button" data-accion="nuevaInc" class="primario">Reportar incidencia</button>
+          </section>
+          <section id="incForm" data-area="incidencias" hidden>
+            <h1 tabindex="-1">Reportar incidencia</h1>
+            <p class="subtitulo">Edificio Los Olivos</p>
+            <label>Fecha de la jornada *<input class="form-control" id="fechaInc" type="date" required>
+            </label>
+            <button type="button" data-accion="ubicacion" class="dato">
+              <small>Ubicación *</small>
+              <strong>
+                <span data-valor="ubicacion">
+                </span>
+              </strong>
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M5 12h14m-6-6 6 6-6 6"/>
+              </svg>
+            </button>
+            <button type="button" data-accion="descripcion" class="dato">
+              <small>Descripción *</small>
+              <strong>
+                <span data-valor="descripcion">
+                </span>
+              </strong>
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M5 12h14m-6-6 6 6-6 6"/>
+              </svg>
+            </button>
+            <button type="button" data-accion="vinculo" class="dato">
+              <small>Partida opcional</small>
+              <strong>
+                <span data-valor="vinculo">
+                </span>
+              </strong>
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M5 12h14m-6-6 6 6-6 6"/>
+              </svg>
+            </button>
+            <button type="button" data-accion="evidencia" class="dato">
+              <small>Evidencia opcional</small>
+              <strong>
+                <span data-valor="foto">
+                </span>
+              </strong>
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M5 12h14m-6-6 6 6-6 6"/>
+              </svg>
+            </button>
+            <button type="button" data-accion="revisarInc" class="primario">Revisar incidencia</button>
+          </section>
+          <section id="ubicacion" data-area="incidencias" hidden>
+            <h1 tabindex="-1">Ubicación</h1>
+            <p class="subtitulo">Edificio Los Olivos</p>
+            <button type="button" data-accion="lugar:A" class="alternativa">Nivel 02 · Borde de losa, sector A</button>
+            <button type="button" data-accion="lugar:B" class="alternativa">Nivel 02 · Borde de losa, sector B</button>
+          </section>
+          <section id="descripcion" data-area="incidencias" hidden>
+            <h1 tabindex="-1">Descripción de la incidencia</h1>
+            <p class="subtitulo">Edificio Los Olivos</p>
+            <label>Describe lo ocurrido<textarea class="form-control" id="textoInc" rows="4">
+              </textarea>
+            </label>
+            <button type="button" data-accion="guardarDesc" class="primario">Usar descripción</button>
+          </section>
+          <section id="vinculo" data-area="incidencias" hidden>
+            <h1 tabindex="-1">Partida relacionada</h1>
+            <p class="subtitulo">Edificio Los Olivos</p>
+            <p>Selecciona una partida si la incidencia corresponde a esa actividad.</p>
+            <button type="button" data-accion="vincular" class="alternativa">Losa de concreto · Nivel 02</button>
+            <button type="button" data-accion="desvincular" class="alternativa">Sin vincular</button>
+          </section>
+          <section id="evidencia" data-area="incidencias" hidden>
+            <h1 tabindex="-1">Evidencia fotográfica</h1>
+            <p class="subtitulo">Edificio Los Olivos</p>
+            <img class="obra" src="img/obra.jpg" alt="Construcción de Edificio Los Olivos">
+            <button type="button" data-accion="fotoEjemplo" class="alternativa">Adjuntar foto de ejemplo</button>
+            <label>Adjuntar una foto de la obra<input class="form-control" id="archivo" type="file" accept="image/*">
+            </label>
+            <button type="button" data-accion="sinFoto" class="alternativa">Continuar sin fotografía</button>
+          </section>
+          <section id="revisionInc" data-area="incidencias" hidden>
+            <h1 tabindex="-1">Revisar incidencia</h1>
+            <p class="subtitulo">Edificio Los Olivos</p>
+            <div id="resumenInc">
+            </div>
+            <button type="button" data-accion="confirmarInc" class="primario">Confirmar registro</button>
+          </section>
+          <section id="incDetalle" data-area="incidencias" hidden>
+            <h1 tabindex="-1">Incidencia registrada</h1>
+            <p class="subtitulo">
+              <span data-valor="codigoInc">
+              </span>
+            </p>
+            <div id="datosInc">
+            </div>
+          </section>
+          <p id="error" role="alert">
+          </p>
+        </main>
+        <nav hidden aria-label="Navegación principal">
+          <button data-tab="obra">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M3 11l9-8 9 8 M5 10v11h14V10 M10 21v-7h4v7"/>
+            </svg>
+            <span>Mi obra</span>
+          </button>
+          <button data-tab="pedidos">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M3 7l9-5 9 5-9 5z M3 7v10l9 5 9-5V7 M12 12v10"/>
+            </svg>
+            <span>Pedidos</span>
+          </button>
+          <button data-tab="avances">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M3 20h18 M6 16v-4 M12 16V6 M18 16V9"/>
+            </svg>
+            <span>Avances</span>
+          </button>
+          <button data-tab="incidencias">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M12 3 2 21h20z M12 9v5m0 3v1"/>
+            </svg>
+            <span>Incidencias</span>
+          </button>
+        </nav>
+      </div>
+      <dialog id="ajustes" aria-labelledby="titulo-ajustes">
+        <header>
+          <h2 id="titulo-ajustes">Perfiles de accesibilidad</h2>
+          <button id="cerrar-ajustes" aria-label="Cerrar accesibilidad">×</button>
+        </header>
+        <div class="preferencias">
+          <button id="volver-perfiles" hidden>‹ Volver a perfiles</button>
+          <section id="perfiles">
+            <button data-perfil="colores">
+              <b aria-hidden="true">◐</b>
+              <span>Daltonismo<small>Intensidad de los colores y contraste</small>
+              </span> ›</button>
+            <button data-perfil="vision">
+              <b aria-hidden="true">Aa</b>
+              <span>Visión baja<small>Tamaño de letra y saturación</small>
+              </span> ›</button>
+            <label class="modo">
+              <span id="icono-modo" aria-hidden="true">☀</span> Modo oscuro <input type="checkbox" id="oscuro" role="switch">
+            </label>
+          </section>
+          <section id="colores" hidden>
+            <label>Intensidad de los colores <output for="intensidad">
+              </output>
+              <input id="intensidad" type="range" min="50" max="150" step="10" value="100">
+            </label>
+            <label>Contraste <output for="contraste">
+              </output>
+              <input id="contraste" type="range" min="100" max="150" step="10" value="100">
+            </label>
+          </section>
+          <section id="vision" hidden>
+            <label>Tamaño de letra <output for="letra">
+              </output>
+              <span class="muestras" aria-hidden="true">
+                <i>A</i>
+                <i>A</i>
+                <i>A</i>
+              </span>
+              <input id="letra" type="range" min="100" max="200" step="25" value="100">
+            </label>
+
+            <label>Saturación de los colores<select class="form-select" id="saturacion">
+                <option value="75">Baja</option>
+                <option value="100" selected>Media</option>
+                <option value="125">Alta</option>
+              </select>
+            </label>
+          </section>
+          <button id="restablecer" class="accion">Restablecer ajustes</button>
+          <button id="predeterminados" class="secundario">Ajustes predeterminados</button>
+          <p id="aviso" role="status">
+          </p>
+        </div>
+      </dialog>
+    </div>
+  </body>
+</html>
